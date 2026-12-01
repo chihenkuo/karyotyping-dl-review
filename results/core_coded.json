@@ -1574,7 +1574,7 @@
   "task": "Segmentation",
   "period": "2024–2026",
   "data": "C",
-  "external": "A",
+  "external": "N",
   "split_unit": "image",
   "access": "full text",
   "patients_reported": "N",

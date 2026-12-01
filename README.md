@@ -13,6 +13,7 @@ The review follows PRISMA 2020. Searches of Scopus, Web of Science Core Collecti
 | Path | Description |
 |---|---|
 | `paper/` | Preprint of the review (PDF, version 3, not peer reviewed) |
+| `data/search_strategy.md` | Complete search strings for Scopus, Web of Science, IEEE Xplore and PubMed, with field tags, year limits, search date and record counts |
 | `data/screening_records.csv` | All 476 unique database records with the two screening passes (rule-based keyword screen and LLM-assisted reviewer screen), the consensus decision, final status, task category, and citation key in the review |
 | `data/other_sources.csv` | The 21 studies from other sources, with the route by which each was found |
 | `data/prisma_counts.json` | Counts behind the PRISMA 2020 flow diagram and the inter-pass agreement (Cohen's κ = 0.66) |
@@ -30,7 +31,7 @@ Abstract texts are not redistributed because they are copyrighted by their publi
 
 **Full-text coding (124 core studies).** The core set is the included method studies discussed in Sects. 6–12. Codes come from the full text where it was accessible (75 studies) and otherwise from the abstract and publisher's page (49). Data source is coded as C (clinical or private data only, including data the authors collected and later released), P (public data only), B (both), or U (not reported or synthetic). Testing on another site is coded E when a model was tested, without training or adaptation on target data, on data from an institution, centre, or banding method that contributed no training data; A when it was tested there only after training or adapting it with target data; and N for internal or temporal testing only. The reporting items are split unit, number of patients, a correctness metric per metaphase or per case, abnormal cases in the evaluation, and code and data release. Core studies are dated by the year of the version consulted, so a study published online late in one year can fall in a different period than in the abstract-level coding. The core set excludes papers that only released a dataset and studies cited only for context.
 
-**Agreement.** On the 124 core studies, the abstract-level keyword coding agrees with the manual coding for 87.9% of studies on testing on another site (E or A) and 69.4% on the use of public data.
+**Agreement.** On the 124 core studies, the abstract-level keyword coding agrees with the manual coding for 88.7% of studies on testing on another site (E or A) and 69.4% on the use of public data.
 
 ## Reproducing the analysis
 

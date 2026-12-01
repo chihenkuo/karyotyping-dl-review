@@ -97,7 +97,7 @@ R108,liu2025esnet,2025,Segmentation,U,N,not reported,N,N,N,N,N,abstract only
 R260,remani2025p3gan,2025,Dataset / other,C,N,not reported,N,N,N,N,Y,abstract only
 shamsi2022karyoai,shamsi2022karyoai,2025,Abnormality detection,B,N,not reported,Y,Y,Y,N,N,full text
 R179,tabassum2025,2025,Abnormality detection,C,N,chromosome,N,N,Y,N,N,full text
-R163,tseng2025mcsegnet,2025,Segmentation,C,A,image,N,N,N,N,N,full text
+R163,tseng2025mcsegnet,2025,Segmentation,C,N,image,N,N,N,N,N,full text
 R048,umbreen2025sam,2025,Segmentation,C,N,not reported,N,N,N,N,N,abstract only
 R175,umbreen2025slas,2025,Segmentation,C,N,image,N,N,N,N,N,full text
 R395,yang2025chroma,2025,Cross-site / generalization,B,N,not reported,N,Y,Y,Y,Y,full text

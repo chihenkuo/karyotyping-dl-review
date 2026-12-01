@@ -31,9 +31,9 @@
   }
  },
  "external": {
-  "N": 114,
+  "N": 115,
   "E": 6,
-  "A": 4
+  "A": 3
  },
  "external_by_period": {
   "2017–2020": {
@@ -48,8 +48,8 @@
   },
   "2024–2026": {
    "E": 5,
-   "A": 3,
-   "N": 48
+   "A": 2,
+   "N": 49
   }
  },
  "external_keys": {
@@ -64,7 +64,6 @@
   "A": [
    "zhang2023chromeda",
    "li2024kdd",
-   "tseng2025mcsegnet",
    "chen2026twostep"
   ]
  },
