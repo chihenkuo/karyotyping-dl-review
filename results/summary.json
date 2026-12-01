@@ -1,30 +1,30 @@
 {
- "N": 207,
- "with_abstract": 168,
+ "N": 213,
+ "with_abstract": 172,
  "period_n": {
-  "2021–2023": 73,
+  "2021–2023": 75,
   "2017–2020": 37,
-  "2024–2026": 97
+  "2024–2026": 101
  },
  "venue": {
-  "Conference": 79,
-  "Journal": 118,
-  "Preprint": 10
+  "Conference": 81,
+  "Journal": 123,
+  "Preprint": 9
  },
  "data": {
-  "Not stated": 132,
+  "Not stated": 138,
   "Private only": 40,
   "Public only": 29,
   "Public and private": 6
  },
- "external": 12,
+ "external": 13,
  "patient_split": 2,
  "code": 15,
  "arch_by_period": {
   "CNN classifier": {
    "2021–2023": 37,
    "2017–2020": 23,
-   "2024–2026": 38
+   "2024–2026": 39
   },
   "Object detector": {
    "2021–2023": 5,
@@ -37,9 +37,9 @@
    "2024–2026": 24
   },
   "Transformer": {
-   "2021–2023": 10,
+   "2021–2023": 9,
    "2017–2020": 0,
-   "2024–2026": 11
+   "2024–2026": 12
   },
   "Generative model": {
    "2021–2023": 6,
@@ -58,7 +58,7 @@
   }
  },
  "arch_total": {
-  "CNN classifier": 98,
+  "CNN classifier": 99,
   "Object detector": 28,
   "Segmentation network": 44,
   "Transformer": 21,
@@ -68,19 +68,98 @@
  },
  "spec": {
   "Amniotic fluid / prenatal": 19,
-  "Peripheral blood": 2,
-  "Bone marrow / oncology": 25
+  "Peripheral blood": 4,
+  "Bone marrow / oncology": 27
  },
  "band": {
-  "G-band": 22,
+  "G-band": 23,
   "Q-band / DAPI": 6,
   "R-band": 5,
   "Multicolour FISH": 7
  },
+ "arch_by_task": {
+  "CNN classifier": {
+   "Abnormality detection": 22,
+   "Classification": 36,
+   "Cross-site / generalization": 2,
+   "Dataset / other": 3,
+   "Detection / enumeration": 4,
+   "Metaphase selection": 7,
+   "Segmentation": 20,
+   "Straightening": 2,
+   "System / clinical evaluation": 3
+  },
+  "Object detector": {
+   "Abnormality detection": 3,
+   "Classification": 4,
+   "Cross-site / generalization": 0,
+   "Dataset / other": 1,
+   "Detection / enumeration": 8,
+   "Metaphase selection": 1,
+   "Segmentation": 7,
+   "Straightening": 1,
+   "System / clinical evaluation": 3
+  },
+  "Segmentation network": {
+   "Abnormality detection": 2,
+   "Classification": 1,
+   "Cross-site / generalization": 0,
+   "Dataset / other": 3,
+   "Detection / enumeration": 1,
+   "Metaphase selection": 1,
+   "Segmentation": 34,
+   "Straightening": 0,
+   "System / clinical evaluation": 2
+  },
+  "Transformer": {
+   "Abnormality detection": 5,
+   "Classification": 6,
+   "Cross-site / generalization": 1,
+   "Dataset / other": 1,
+   "Detection / enumeration": 3,
+   "Metaphase selection": 1,
+   "Segmentation": 2,
+   "Straightening": 2,
+   "System / clinical evaluation": 0
+  },
+  "Generative model": {
+   "Abnormality detection": 4,
+   "Classification": 2,
+   "Cross-site / generalization": 0,
+   "Dataset / other": 3,
+   "Detection / enumeration": 0,
+   "Metaphase selection": 1,
+   "Segmentation": 1,
+   "Straightening": 4,
+   "System / clinical evaluation": 1
+  },
+  "Foundation, SSL or language model": {
+   "Abnormality detection": 1,
+   "Classification": 3,
+   "Cross-site / generalization": 3,
+   "Dataset / other": 0,
+   "Detection / enumeration": 0,
+   "Metaphase selection": 1,
+   "Segmentation": 3,
+   "Straightening": 0,
+   "System / clinical evaluation": 0
+  },
+  "Graph or recurrent model": {
+   "Abnormality detection": 1,
+   "Classification": 3,
+   "Cross-site / generalization": 0,
+   "Dataset / other": 0,
+   "Detection / enumeration": 0,
+   "Metaphase selection": 0,
+   "Segmentation": 0,
+   "Straightening": 0,
+   "System / clinical evaluation": 0
+  }
+ },
  "external_by_task": {
   "Abnormality detection": [
    1,
-   30
+   33
   ],
   "Classification": [
    1,
@@ -96,11 +175,11 @@
   ],
   "Detection / enumeration": [
    1,
-   9
+   10
   ],
   "Metaphase selection": [
-   0,
-   12
+   1,
+   11
   ],
   "Segmentation": [
    1,
@@ -112,13 +191,13 @@
   ],
   "System / clinical evaluation": [
    1,
-   15
+   18
   ]
  },
  "data_by_period": {
   "2021–2023": {
-   "Not stated": 49,
-   "Private only": 13,
+   "Not stated": 52,
+   "Private only": 12,
    "Public only": 9,
    "Public and private": 2
   },
@@ -129,24 +208,24 @@
    "Public and private": 1
   },
   "2024–2026": {
-   "Private only": 16,
+   "Private only": 17,
    "Public only": 16,
-   "Not stated": 62,
+   "Not stated": 65,
    "Public and private": 3
   }
  },
  "external_by_period": {
   "2021–2023": [
    0,
-   73
+   75
   ],
   "2017–2020": [
    0,
    37
   ],
   "2024–2026": [
-   12,
-   97
+   13,
+   101
   ]
  }
 }

@@ -55,7 +55,7 @@ if PRINT:
         ax.barh(y + (1 - k) * h, v, h, color=PER_COL[k], edgecolor="black", linewidth=0.4,
                 label=f"{p} (n = {n207[p]})")
     ax.set_yticks(y); ax.set_yticklabels(lab); ax.set_xlabel("Studies in period (%)"); ax.set_xlim(0, 70)
-    ax.set_title("(a) Model families, all 207 studies", loc="left", x=-0.3, fontsize=9)
+    ax.set_title(f"(a) Model families, all {len(rows)} studies", loc="left", x=-0.3, fontsize=9)
     ax.legend(frameon=False, loc="lower right", handlelength=1.0)
     PL = ["'17–20", "'21–23", "'24–26"]
 
@@ -82,18 +82,23 @@ if PRINT:
               "(c) Data source, core studies", ["Clinical/private only", "Public only", "Both", "Not reported/synthetic"],
               {"#D55E00", "#009E73"})
     ax = axin(3.85, 1.05, 1.18, 1.7); x = np.arange(3); w = 0.36
-    nc = [sum(1 for s in core if s["period"] == p and s["external"]) for p in P]
+    ne = [sum(1 for s in core if s["period"] == p and s["external"] == "E") for p in P]
+    nad = [sum(1 for s in core if s["period"] == p and s["external"] == "A") for p in P]
     na = [sum(1 for r in rows if r["period"] == p and r["external"] == "True") for p in P]
-    b1 = ax.bar(x - w / 2, [100 * a / ncore[p] for a, p in zip(nc, P)], w, color="#1F4E79", edgecolor="black",
-                linewidth=0.4, label="Core studies (full text)")
+    pe = [100 * a / ncore[p] for a, p in zip(ne, P)]; pa = [100 * a / ncore[p] for a, p in zip(nad, P)]
+    ax.bar(x - w / 2, pe, w, color="#1F4E79", edgecolor="black", linewidth=0.4, label="Core, without retraining")
+    ax.bar(x - w / 2, pa, w, bottom=pe, color="white", edgecolor="#1F4E79", hatch="/////", linewidth=0.4,
+           label="Core, after target adaptation")
     b2 = ax.bar(x + w / 2, [100 * a / n207[p] for a, p in zip(na, P)], w, color="#5B9BD5", edgecolor="black",
                 linewidth=0.4, label="All studies (abstract)")
-    for bars, nums in ((b1, nc), (b2, na)):
-        for bar, n in zip(bars, nums):
-            ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.6, str(n), ha="center", va="bottom",
-                    fontsize=8)
-    ax.set_xticks(x); ax.set_xticklabels(PL); ax.set_ylabel("With external validation (%)"); ax.set_ylim(0, 40)
-    ax.set_title("(d) External validation", loc="left", x=-0.32, fontsize=9)
+    for i in range(3):
+        lab = f"{ne[i]}+{nad[i]}" if nad[i] else str(ne[i])
+        ax.text(x[i] - 0.02, pe[i] + pa[i] + 0.4, lab, ha="right", va="bottom", fontsize=8)
+        ax.text(x[i] + 0.02, b2[i].get_height() + 0.4, str(na[i]), ha="left", va="bottom", fontsize=8)
+    top = max(max(e + a for e, a in zip(pe, pa)), max(b.get_height() for b in b2))
+    ax.set_xticks(x); ax.set_xticklabels(PL); ax.set_ylabel("Tested on another site (%)")
+    ax.set_ylim(0, 5 * int(top / 5 + 2))
+    ax.set_title("(d) External testing", loc="left", x=-0.32, fontsize=9)
     ax.legend(frameon=False, loc="upper left", bbox_to_anchor=(-0.32, -0.3), ncol=1, handlelength=1.0,
               labelspacing=0.25, borderaxespad=0)
     fig.savefig(STEM + ".pdf", bbox_inches="tight", pad_inches=0.02)
@@ -112,7 +117,7 @@ for k, p in enumerate(P):
     v = [100 * sum(1 for r in rows if r["period"] == p and r["arch:" + f] == "True") / n207[p] for f in fam]
     ax.barh(y + (1 - k) * h, v, h, color=PER_COL[k], edgecolor="black", linewidth=0.5, label=f"{PS[k]} (n = {n207[p]})")
 ax.set_yticks(y); ax.set_yticklabels(lab); ax.set_xlabel("Studies in period (%)"); ax.set_xlim(0, 70)
-ax.set_title("(a) Model families" if PRINT else "(a) Model families (all 207 studies)", loc="left")
+ax.set_title("(a) Model families" if PRINT else "(a) Model families (all %d studies)" % len(rows) + "", loc="left")
 ax.legend(frameon=False, loc="lower right")
 
 
@@ -140,7 +145,7 @@ stacked(axs[1, 0], ["C", "P", "B", "U"], ["#D55E00", "#009E73", "#56B4E9", "#BBB
         {"#D55E00", "#009E73"})
 # (d) external validation
 ax = axs[1, 1]; x = np.arange(3); w = 0.36
-nc = [sum(1 for s in core if s["period"] == p and s["external"]) for p in P]
+nc = [sum(1 for s in core if s["period"] == p and s["external"] in ("E", "A")) for p in P]
 na = [sum(1 for r in rows if r["period"] == p and r["external"] == "True") for p in P]
 b1 = ax.bar(x - w / 2, [100 * a / ncore[p] for a, p in zip(nc, P)], w, color="#1F4E79", edgecolor="black", linewidth=0.5,
             label="Core studies (full text)")

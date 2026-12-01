@@ -1,4 +1,4 @@
-"""Code the 207 included studies from titles and abstracts with a predefined keyword dictionary.
+"""Code the included studies from titles and abstracts with a predefined keyword dictionary.
 
 Reproduces results/coded_studies.csv, results/summary.json and results/agreement.json of the review
 (Sect. 2.3 and Sect. 3). Run scripts/fetch_abstracts.py first; without work/abstracts.json all studies are coded from
@@ -93,21 +93,23 @@ summ["arch_by_period"] = {k: {p: sum(1 for r in rows if r["period"] == p and r["
 summ["arch_total"] = {k: sum(r["arch:" + k] for r in rows) for k in ARCH}
 summ["spec"] = {k: sum(r["spec:" + k] for r in rows) for k in SPEC}
 summ["band"] = {k: sum(r["band:" + k] for r in rows) for k in BAND}
+summ["arch_by_task"] = {k: {t: sum(1 for r in rows if r["task"] == t and r["arch:" + k]) for t in sorted(set(r["task"] for r in rows))} for k in ARCH}
 summ["external_by_task"] = {t: [sum(1 for r in rows if r["task"] == t and r["external"]), sum(1 for r in rows if r["task"] == t)]
                             for t in sorted(set(r["task"] for r in rows))}
 summ["data_by_period"] = {p: dict(Counter(r["data"] for r in rows if r["period"] == p)) for p in per}
 summ["external_by_period"] = {p: [sum(1 for r in rows if r["period"] == p and r["external"]), per[p]] for p in per}
 (OUT / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1), encoding="utf-8")
 
-# ---- agreement with the manual full-text extraction table (matched by DOI)
-coded = {r["doi"]: r for r in rows if r["doi"]}
+# ---- agreement with the manual full-text codes of the core studies (one comparison per study, matched by study ID)
+coded = {r["id"]: r for r in rows}
 agree, matched = defaultdict(lambda: [0, 0]), 0
-for m in csv.DictReader(open("data/core_validation.csv", encoding="utf-8")):
-    if m["doi"] not in coded:
+for m in csv.DictReader(open("data/core_studies_manual.csv", encoding="utf-8")):
+    if m["id"] not in coded:
         continue
-    matched += 1; r = coded[m["doi"]]
-    agree["external"][0] += int((m["manual_external"] == "True") == r["external"]); agree["external"][1] += 1
+    matched += 1; r = coded[m["id"]]
+    # external: any test on another institution or banding method (E or A) in the full text
+    agree["external"][0] += int((m["external_validation"] in ("E", "A")) == r["external"]); agree["external"][1] += 1
     auto_pub = r["data"] in ("Public only", "Public and private")
-    agree["public data"][0] += int((m["manual_public"] == "True") == auto_pub); agree["public data"][1] += 1
+    agree["public data"][0] += int((m["data_source"] in ("P", "B")) == auto_pub); agree["public data"][1] += 1
 (OUT / "agreement.json").write_text(json.dumps({"matched": matched, **dict(agree)}, ensure_ascii=False, indent=1), encoding="utf-8")
 print("coded", len(rows), "studies; with abstract:", summ["with_abstract"], "| agreement:", matched, dict(agree))

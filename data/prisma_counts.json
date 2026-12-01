@@ -19,17 +19,18 @@
  "sought": 199,
  "not_retrieved": 4,
  "assessed": 195,
- "excluded_elig": 2,
+ "excluded_elig": 3,
  "elig_reasons": {
   "R058": "earlier conference version of an included journal article (R267)",
-  "R286": "radiation biodosimetry (unstable aberrations), identified from the full text"
+  "R286": "radiation biodosimetry (unstable aberrations), identified from the full text",
+  "R227": "plant chromosome images (not human), identified when the full texts were checked again in December 2026"
  },
- "other_identified": 16,
+ "other_identified": 23,
  "other_dup": 1,
  "other_nr": 1,
- "included_db": 193,
- "other": 14,
- "included": 207,
+ "included_db": 192,
+ "other": 21,
+ "included": 213,
  "kappa": 0.66,
  "agree": 397,
  "disagree": 79,
@@ -39,23 +40,24 @@
   "2018": 5,
   "2019": 11,
   "2020": 18,
-  "2021": 15,
-  "2022": 31,
-  "2023": 27,
-  "2024": 34,
-  "2025": 30,
-  "2026": 33
+  "2021": 14,
+  "2022": 30,
+  "2023": 31,
+  "2024": 35,
+  "2025": 32,
+  "2026": 34
  },
  "per_cat": {
   "Classification": 61,
   "Segmentation": 54,
-  "Abnormality detection": 30,
-  "System / clinical evaluation": 15,
-  "Metaphase selection": 12,
+  "Abnormality detection": 33,
+  "System / clinical evaluation": 18,
+  "Metaphase selection": 11,
   "Dataset / other": 11,
-  "Detection / enumeration": 9,
+  "Detection / enumeration": 10,
   "Cross-site / generalization": 8,
   "Straightening": 7
  },
- "cited_included": 127
+ "cited_included": 136,
+ "other_note": "16 reports from citation chasing and preprint servers (14 studies added) and 7 studies identified in December 2026 by a targeted search of meeting-abstract supplements and homolog-comparison methods"
 }
