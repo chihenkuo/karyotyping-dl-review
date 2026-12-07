@@ -1,4 +1,4 @@
-"""Summarize the manual full-text codes of the core method studies (the included studies discussed in Sects. 6-12).
+"""Summarize the study-level codes of the core method studies (the included studies discussed in Sects. 6-12).
 
 data/core_studies_manual.csv holds one row per core study:
   id                    study ID in data/included_studies.csv (database record ID, or the citation key for studies

@@ -1,65 +1,70 @@
 {
- "n_core": 124,
+ "n_core": 139,
  "period_n": {
-  "2017–2020": 23,
-  "2021–2023": 45,
-  "2024–2026": 56
+  "2017–2020": 25,
+  "2021–2023": 51,
+  "2024–2026": 63
  },
  "data": {
-  "P": 22,
-  "B": 22,
-  "C": 70,
-  "U": 10
+  "P": 23,
+  "B": 24,
+  "C": 77,
+  "U": 15
  },
  "data_by_period": {
   "2017–2020": {
    "P": 4,
    "B": 3,
-   "C": 16
+   "C": 17,
+   "U": 1
   },
   "2021–2023": {
-   "U": 5,
-   "C": 25,
+   "U": 8,
+   "C": 27,
    "P": 10,
-   "B": 5
+   "B": 6
   },
   "2024–2026": {
-   "C": 29,
-   "U": 5,
-   "P": 8,
-   "B": 14
+   "C": 33,
+   "B": 15,
+   "U": 6,
+   "P": 9
   }
  },
  "external": {
-  "N": 115,
-  "E": 6,
+  "N": 126,
+  "E": 10,
   "A": 3
  },
  "external_by_period": {
   "2017–2020": {
    "E": 0,
    "A": 0,
-   "N": 23
+   "N": 25
   },
   "2021–2023": {
-   "E": 1,
+   "E": 3,
    "A": 1,
-   "N": 43
+   "N": 47
   },
   "2024–2026": {
-   "E": 5,
+   "E": 7,
    "A": 2,
-   "N": 49
+   "N": 54
   }
  },
  "external_keys": {
   "E": [
    "chang2023supcon",
+   "chen2024karyoxpert",
    "li2024mcvae",
    "cai2026gcrl",
    "sfda2026",
    "wang2026axialformer",
-   "wang2026chromonext"
+   "wang2026chromonext",
+   "steele2025gimo",
+   "remani2022debris",
+   "zhou2024win"
   ],
   "A": [
    "zhang2023chromeda",
@@ -68,22 +73,22 @@
   ]
  },
  "split_unit": {
-  "chromosome": 31,
-  "image": 22,
-  "not reported": 54,
+  "chromosome": 33,
+  "image": 28,
+  "not reported": 57,
   "patient": 6,
-  "not applicable": 11
+  "not applicable": 15
  },
  "patient_split_of_trained": [
   6,
-  113
+  124
  ],
  "checklist": {
-  "patients_reported": 30,
-  "image_or_case_metric": 21,
-  "abnormal_cases": 36,
-  "code_released": 25,
-  "data_released": 13
+  "patients_reported": 37,
+  "image_or_case_metric": 25,
+  "abnormal_cases": 38,
+  "code_released": 26,
+  "data_released": 14
  },
  "checklist_by_period": {
   "2017–2020": {
@@ -94,22 +99,22 @@
    "data_released": 4
   },
   "2021–2023": {
-   "patients_reported": 8,
-   "image_or_case_metric": 2,
-   "abnormal_cases": 11,
-   "code_released": 13,
-   "data_released": 5
+   "patients_reported": 11,
+   "image_or_case_metric": 5,
+   "abnormal_cases": 12,
+   "code_released": 14,
+   "data_released": 6
   },
   "2024–2026": {
-   "patients_reported": 18,
-   "image_or_case_metric": 12,
-   "abnormal_cases": 21,
+   "patients_reported": 22,
+   "image_or_case_metric": 13,
+   "abnormal_cases": 22,
    "code_released": 10,
    "data_released": 4
   }
  },
  "access": {
-  "full text": 75,
-  "abstract only": 49
+  "full text": 88,
+  "abstract only": 51
  }
 }

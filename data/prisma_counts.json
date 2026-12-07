@@ -25,12 +25,9 @@
   "R286": "radiation biodosimetry (unstable aberrations), identified from the full text",
   "R227": "plant chromosome images (not human), identified when the full texts were checked again in December 2026"
  },
- "other_identified": 23,
- "other_dup": 1,
- "other_nr": 1,
  "included_db": 192,
- "other": 21,
- "included": 213,
+ "other": 30,
+ "included": 222,
  "kappa": 0.66,
  "agree": 397,
  "disagree": 79,
@@ -41,23 +38,44 @@
   "2019": 11,
   "2020": 18,
   "2021": 14,
-  "2022": 30,
-  "2023": 31,
-  "2024": 35,
-  "2025": 32,
-  "2026": 34
+  "2022": 31,
+  "2023": 32,
+  "2024": 36,
+  "2025": 34,
+  "2026": 38
  },
  "per_cat": {
-  "Classification": 61,
-  "Segmentation": 54,
-  "Abnormality detection": 33,
-  "System / clinical evaluation": 18,
-  "Metaphase selection": 11,
+  "Classification": 62,
+  "Segmentation": 55,
+  "Abnormality detection": 36,
+  "System / clinical evaluation": 23,
   "Dataset / other": 11,
   "Detection / enumeration": 10,
+  "Metaphase selection": 10,
   "Cross-site / generalization": 8,
   "Straightening": 7
  },
- "cited_included": 136,
- "other_note": "16 reports from citation chasing and preprint servers (14 studies added) and 7 studies identified in December 2026 by a targeted search of meeting-abstract supplements and homolog-comparison methods"
+ "cited_included": 141,
+ "other_note": "Citation chasing and preprint servers: 18 reports, 14 studies added (not added: one conference abstract of an included study, the meeting abstract burnside2025gimo, replaced by its journal version, the meeting abstract rosenblum2026gimo, which does not establish a deep-learning model, and the conference version xiao2019deepace of the included article xiao2020deepacev2). Targeted search with fixed query strings (December 2026; S1, S2 and the S1b extension): 1,088 records: the 6 studies of the first, free-text pass, 48 records already handled by the database search or citation chasing, and 1,034 new records screened in two independent passes, of which 1,024 were excluded and 10 added (16 studies from this route). One article seen on a vendor's website was not added.",
+ "other_sources": {
+  "citation chasing and preprint servers": {
+   "reports": 18,
+   "not added": 4,
+   "added": 14
+  },
+  "targeted search (fixed query strings)": {
+   "records": 1088,
+   "studies of the first, free-text pass": 6,
+   "handled earlier by the database search or citation chasing": 48,
+   "new records screened": 1034,
+   "excluded": 1024,
+   "added from the new records": 10,
+   "added": 16
+  },
+  "vendor website": {
+   "reports": 1,
+   "not added": 1,
+   "added": 0
+  }
+ }
 }

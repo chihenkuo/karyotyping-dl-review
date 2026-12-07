@@ -1,0 +1,21 @@
+key,outcome,rob_selection,rob_index,rob_reference,rob_flow,app_selection,app_index,app_reference,adjudicated_fields
+haferlach2020,Chromosome; time,high,low,unclear,high,high,low,low,
+vajen2021,Chromosome; time,high,unclear,low,low,high,low,low,rob_index (karyogram-level split without patient separation: leakage cannot be excluded)
+xu2023gimo,Time,high,unclear,low,high,high,low,low,rob_reference (comparator is a defined within-case manual workflow on the same images); rob_flow (fixed order (DNN arm first) without counterbalancing; completeness not reported)
+fedderson2023gimo,Chromosome; time,unclear,unclear,unclear,unclear,low,low,low,
+hong2023cancergenet,Time,unclear,unclear,unclear,high,low,low,unclear,
+borri2023htct,Time,unclear,unclear,unclear,unclear,low,low,unclear,app_reference (comparator workflow only partly described)
+wang2024aplm,Chromosome,high,high,low,low,high,unclear,high,"rob_flow (all test metaphases ran through both strategies against the same reference); app_index (research prototype evaluated per chromosome only); app_reference (target is chromosome class in normal cells, not abnormal karyotypes)"
+aiprenatal2024,Case; time,high,low,high,low,low,low,low,"rob_selection (311 of 1,000 cases abnormal, far above routine yield: enriched sample); rob_index (automatic result recorded before the geneticist's review)"
+zhou2024das,Chromosome; time,high,unclear,high,unclear,high,low,unclear,app_reference (chromosome-level correctness rather than the case-level karyotype)
+zhu2025humgen,Case; time,high,unclear,low,low,high,low,low,
+steele2025gimo,Metaphase; time,high,high,high,high,unclear,high,unclear,rob_reference (placement errors scored on the AI karyogram after correction by the same analysts); app_reference (no reference procedure for placement errors is described)
+avenarius2025gimo,Time,unclear,unclear,unclear,high,low,low,unclear,app_reference (case turnaround is not specific to the karyogram step the AI changes)
+alonso2025soho,Time,unclear,unclear,unclear,high,low,low,low,
+ardila2025cancergenet,Chromosome,high,unclear,unclear,high,unclear,unclear,low,"app_index (newly developed application, version not stated)"
+mosaic2026,Case,high,unclear,high,high,high,low,low,app_reference (confirmed mosaicism by CNV-seq or FISH matches the target condition)
+wu2026ijms,Chromosome,unclear,low,low,high,low,high,low,
+steele2026gimo,Time,unclear,high,low,low,low,low,low,rob_reference (comparator is the installed non-AI software on the same images)
+burnside2026gimo,Chromosome; metaphase; time,high,high,high,high,high,high,low,
+alsubaie2026,Case,unclear,high,low,unclear,low,high,low,
+asi2026,Chromosome; time,high,unclear,high,high,high,low,low,

@@ -1,18 +1,18 @@
 {
- "N": 213,
- "with_abstract": 172,
+ "N": 222,
+ "with_abstract": 178,
  "period_n": {
-  "2021–2023": 75,
+  "2021–2023": 77,
   "2017–2020": 37,
-  "2024–2026": 101
+  "2024–2026": 108
  },
  "venue": {
   "Conference": 81,
-  "Journal": 123,
-  "Preprint": 9
+  "Journal": 131,
+  "Preprint": 10
  },
  "data": {
-  "Not stated": 138,
+  "Not stated": 147,
   "Private only": 40,
   "Public only": 29,
   "Public and private": 6
@@ -21,32 +21,32 @@
  "patient_split": 2,
  "code": 15,
  "arch_by_period": {
-  "CNN classifier": {
-   "2021–2023": 37,
-   "2017–2020": 23,
-   "2024–2026": 39
+  "CNN-based model": {
+   "2021–2023": 40,
+   "2017–2020": 26,
+   "2024–2026": 54
   },
   "Object detector": {
-   "2021–2023": 5,
+   "2021–2023": 4,
    "2017–2020": 3,
-   "2024–2026": 20
+   "2024–2026": 14
   },
   "Segmentation network": {
    "2021–2023": 13,
    "2017–2020": 7,
-   "2024–2026": 24
+   "2024–2026": 25
   },
   "Transformer": {
-   "2021–2023": 9,
+   "2021–2023": 7,
    "2017–2020": 0,
    "2024–2026": 12
   },
   "Generative model": {
    "2021–2023": 6,
    "2017–2020": 3,
-   "2024–2026": 7
+   "2024–2026": 8
   },
-  "Foundation, SSL or language model": {
+  "Contrastive, SSL, foundation or language model": {
    "2021–2023": 2,
    "2017–2020": 0,
    "2024–2026": 9
@@ -58,47 +58,47 @@
   }
  },
  "arch_total": {
-  "CNN classifier": 99,
-  "Object detector": 28,
-  "Segmentation network": 44,
-  "Transformer": 21,
-  "Generative model": 16,
-  "Foundation, SSL or language model": 11,
+  "CNN-based model": 120,
+  "Object detector": 21,
+  "Segmentation network": 45,
+  "Transformer": 19,
+  "Generative model": 17,
+  "Contrastive, SSL, foundation or language model": 11,
   "Graph or recurrent model": 4
  },
  "spec": {
   "Amniotic fluid / prenatal": 19,
-  "Peripheral blood": 4,
-  "Bone marrow / oncology": 27
+  "Peripheral blood": 2,
+  "Bone marrow / oncology": 28
  },
  "band": {
-  "G-band": 23,
-  "Q-band / DAPI": 6,
+  "G-band": 24,
+  "Q-band / DAPI": 7,
   "R-band": 5,
   "Multicolour FISH": 7
  },
  "arch_by_task": {
-  "CNN classifier": {
-   "Abnormality detection": 22,
-   "Classification": 36,
+  "CNN-based model": {
+   "Abnormality detection": 24,
+   "Classification": 39,
    "Cross-site / generalization": 2,
-   "Dataset / other": 3,
-   "Detection / enumeration": 4,
+   "Dataset / other": 4,
+   "Detection / enumeration": 7,
    "Metaphase selection": 7,
-   "Segmentation": 20,
+   "Segmentation": 31,
    "Straightening": 2,
-   "System / clinical evaluation": 3
+   "System / clinical evaluation": 4
   },
   "Object detector": {
-   "Abnormality detection": 3,
+   "Abnormality detection": 2,
    "Classification": 4,
    "Cross-site / generalization": 0,
-   "Dataset / other": 1,
+   "Dataset / other": 0,
    "Detection / enumeration": 8,
    "Metaphase selection": 1,
-   "Segmentation": 7,
-   "Straightening": 1,
-   "System / clinical evaluation": 3
+   "Segmentation": 4,
+   "Straightening": 0,
+   "System / clinical evaluation": 2
   },
   "Segmentation network": {
    "Abnormality detection": 2,
@@ -107,19 +107,19 @@
    "Dataset / other": 3,
    "Detection / enumeration": 1,
    "Metaphase selection": 1,
-   "Segmentation": 34,
+   "Segmentation": 35,
    "Straightening": 0,
    "System / clinical evaluation": 2
   },
   "Transformer": {
    "Abnormality detection": 5,
-   "Classification": 6,
+   "Classification": 5,
    "Cross-site / generalization": 1,
-   "Dataset / other": 1,
+   "Dataset / other": 0,
    "Detection / enumeration": 3,
    "Metaphase selection": 1,
-   "Segmentation": 2,
-   "Straightening": 2,
+   "Segmentation": 3,
+   "Straightening": 1,
    "System / clinical evaluation": 0
   },
   "Generative model": {
@@ -129,11 +129,11 @@
    "Dataset / other": 3,
    "Detection / enumeration": 0,
    "Metaphase selection": 1,
-   "Segmentation": 1,
+   "Segmentation": 2,
    "Straightening": 4,
    "System / clinical evaluation": 1
   },
-  "Foundation, SSL or language model": {
+  "Contrastive, SSL, foundation or language model": {
    "Abnormality detection": 1,
    "Classification": 3,
    "Cross-site / generalization": 3,
@@ -158,12 +158,12 @@
  },
  "external_by_task": {
   "Abnormality detection": [
-   1,
-   33
+   2,
+   36
   ],
   "Classification": [
    1,
-   61
+   62
   ],
   "Cross-site / generalization": [
    6,
@@ -178,12 +178,12 @@
    10
   ],
   "Metaphase selection": [
-   1,
-   11
+   0,
+   10
   ],
   "Segmentation": [
    1,
-   54
+   55
   ],
   "Straightening": [
    0,
@@ -191,12 +191,12 @@
   ],
   "System / clinical evaluation": [
    1,
-   18
+   23
   ]
  },
  "data_by_period": {
   "2021–2023": {
-   "Not stated": 52,
+   "Not stated": 54,
    "Private only": 12,
    "Public only": 9,
    "Public and private": 2
@@ -210,14 +210,14 @@
   "2024–2026": {
    "Private only": 17,
    "Public only": 16,
-   "Not stated": 65,
+   "Not stated": 72,
    "Public and private": 3
   }
  },
  "external_by_period": {
   "2021–2023": [
    0,
-   75
+   77
   ],
   "2017–2020": [
    0,
@@ -225,7 +225,7 @@
   ],
   "2024–2026": [
    13,
-   101
+   108
   ]
  }
 }

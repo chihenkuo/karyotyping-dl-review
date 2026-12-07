@@ -8,19 +8,19 @@ R007,zhang2018cnn,2018,Classification,C,N,not reported,N,Y,N,N,N,abstract only
 R310,altinsoy2019,2019,Segmentation,C,N,not reported,N,N,N,N,N,abstract only
 R026,ding2019fasterrcnn,2019,Classification,C,N,not reported,N,N,N,N,N,abstract only
 R237,hu2019cmb,2019,Classification,C,N,not reported,N,N,N,N,Y,abstract only
-R030,qin2019varifocal,2019,Classification,C,N,patient,Y,Y,Y,N,N,full text
+R030,qin2019varifocal,2019,Classification,C,N,patient,Y,N,Y,N,N,full text
 R372,saleh2019,2019,Segmentation,P,N,not reported,N,N,N,N,N,abstract only
 R045,xie2019statistical,2019,Classification,C,N,chromosome,N,N,N,N,N,full text
 yan2019t922,yan2019t922,2019,Abnormality detection,C,N,not reported,Y,Y,Y,N,N,full text
-R049,alkharraz2020,2020,Abnormality detection,B,N,not reported,N,Y,Y,N,N,abstract only
+R049,alkharraz2020,2020,Abnormality detection,B,N,image,N,Y,Y,N,N,full text
 R273,andrade2020crcnne,2020,Classification,C,N,not reported,N,N,N,N,Y,abstract only
 R044,bai2020yolov3,2020,Detection / enumeration,C,N,image,N,N,N,N,N,full text
 R079,cao2020chromseg,2020,Segmentation,C,N,chromosome,N,N,N,Y,Y,full text
 R051,chen2020simulation,2020,Segmentation,P,N,not reported,N,N,N,N,N,abstract only
 haferlach2020,haferlach2020,2020,System / clinical evaluation,C,N,not reported,Y,Y,N,N,N,full text
 R084,li2020csganomaly,2020,Abnormality detection,B,N,not reported,N,N,Y,N,N,abstract only
-R383,lin2020aspanet,2020,Segmentation,C,N,chromosome,N,N,N,N,N,abstract only
-R063,wang2020extresnet,2020,Classification,C,N,image,N,Y,N,N,N,full text
+R383,lin2020aspanet,2020,Segmentation,C,N,chromosome,N,N,N,N,N,full text
+R063,wang2020extresnet,2020,Classification,C,N,image,N,N,N,N,N,full text
 R008,xiao2020deepacev2,2020,Detection / enumeration,C,N,image,N,Y,N,N,N,full text
 R265,song2021npl,2021,Segmentation,U,N,not reported,N,N,N,N,N,abstract only
 R071,song2021straighten,2021,Straightening,C,N,chromosome,N,N,N,N,N,full text
@@ -42,10 +42,10 @@ R248,menaka2022chromenet,2022,Classification,P,N,not reported,N,N,N,N,N,abstract
 R218,nimitha2022,2022,Abnormality detection,B,N,not reported,N,N,Y,N,N,abstract only
 R004,pijackova2022,2022,Segmentation,U,N,not reported,N,N,N,N,N,abstract only
 R039,uzolas2022,2022,Abnormality detection,B,N,chromosome,N,N,Y,N,N,full text
-R224,vajen2021,2022,Classification,C,N,not reported,N,N,N,N,N,abstract only
-R272,wei2022uncertainty,2022,Classification,C,N,not reported,N,N,N,N,N,abstract only
+R224,vajen2021,2022,Classification,C,N,image,Y,N,Y,N,N,full text
+R272,wei2022uncertainty,2022,Classification,C,N,not reported,Y,N,N,N,N,full text
 zheng2022chrsnet,zheng2022chrsnet,2022,Straightening,P,N,chromosome,N,N,N,Y,N,full text
-bechar2023jmb,bechar2023jmb,2023,Abnormality detection,C,N,not reported,N,N,Y,Y,N,abstract only
+bechar2023jmb,bechar2023jmb,2023,Abnormality detection,C,N,chromosome,N,N,Y,Y,N,full text
 borri2023htct,borri2023htct,2023,System / clinical evaluation,C,N,not applicable,N,N,Y,N,N,full text
 chang2023supcon,chang2023supcon,2023,Classification,B,E,not reported,Y,N,N,N,N,full text
 R267,chen2023chrosegnet,2023,Segmentation,C,N,image,N,N,N,N,N,full text
@@ -61,7 +61,7 @@ R016,nguyen2023stn,2023,Classification,U,N,not reported,N,N,N,Y,Y,abstract only
 R066,song2023vitpatch,2023,Straightening,C,N,chromosome,N,N,N,N,N,full text
 R041,wang2023deepchm,2023,Detection / enumeration,C,N,patient,Y,Y,N,Y,Y,full text
 R283,wang2023down,2023,Abnormality detection,B,N,image,Y,Y,Y,N,N,full text
-R198,wang2024aplm,2023,Classification,C,N,not reported,N,N,N,N,N,abstract only
+R198,wang2024aplm,2024,Classification,C,N,image,Y,N,N,N,N,full text
 R014,xia2023karyonet,2023,Classification,C,N,not reported,N,N,Y,Y,N,abstract only
 R196,yang2023mep,2023,Abnormality detection,C,N,chromosome,Y,N,Y,Y,N,full text
 R075,you2023autokary,2023,Dataset / other,C,N,not reported,Y,N,N,N,Y,full text
@@ -71,7 +71,7 @@ R319,aiprenatal2024,2024,System / clinical evaluation,C,N,not applicable,Y,Y,Y,N
 R201,chang2023progressive,2024,Segmentation,C,N,not reported,N,N,N,N,N,abstract only
 R255,chang2024triple,2024,Classification,C,N,chromosome,N,N,N,N,N,full text
 R294,chen2024brchromnet,2024,Abnormality detection,C,N,image,Y,N,Y,Y,N,full text
-R190,chen2024karyoxpert,2024,Segmentation,C,N,not reported,N,N,N,N,N,abstract only
+R190,chen2024karyoxpert,2024,Segmentation,B,E,image,Y,Y,N,N,N,full text
 R006,chen2024rvc,2024,Cross-site / generalization,U,N,not reported,N,N,N,N,N,abstract only
 R284,fan2024dacseg,2024,Segmentation,C,N,image,N,N,N,Y,N,full text
 R010,geochromnet2024,2024,Segmentation,P,N,not reported,N,N,N,N,N,abstract only
@@ -88,7 +88,6 @@ zhao2023contrastive,zhao2023contrastive,2024,Classification,B,N,chromosome,Y,N,N
 R261,zhou2023kemr,2024,Segmentation,C,N,not reported,N,N,N,N,N,abstract only
 R312,zhou2024das,2024,System / clinical evaluation,C,N,not applicable,Y,Y,Y,N,N,full text
 R291,alonso2025soho,2025,System / clinical evaluation,C,N,not applicable,Y,N,Y,N,N,full text
-burnside2025gimo,burnside2025gimo,2025,System / clinical evaluation,C,N,not applicable,Y,Y,N,N,N,full text
 R015,chang2025icip,2025,Cross-site / generalization,C,N,not reported,N,N,N,Y,N,abstract only
 hao2025eaai,hao2025eaai,2025,Abnormality detection,B,N,not reported,N,N,N,N,N,abstract only
 R019,kuo2025chromosomenet,2025,Detection / enumeration,C,N,image,Y,N,N,N,N,full text
@@ -115,7 +114,6 @@ R145,mosaic2026,2026,System / clinical evaluation,C,N,not applicable,Y,Y,Y,N,N,a
 R076,notac2026,2026,Classification,C,N,chromosome,Y,N,N,N,N,full text
 R162,praveena2025efanet,2026,Classification,C,N,not reported,N,N,N,N,N,abstract only
 R140,rosas2026,2026,Detection / enumeration,P,N,image,N,N,Y,Y,Y,full text
-rosenblum2026gimo,rosenblum2026gimo,2026,Metaphase selection,C,N,not applicable,Y,Y,Y,N,N,full text
 R313,sfda2026,2026,Cross-site / generalization,B,E,chromosome,Y,N,N,N,N,full text
 R264,wang2026axialformer,2026,Classification,B,E,chromosome,N,N,N,N,N,full text
 R097,wang2026chromonext,2026,Classification,B,E,chromosome,N,N,N,N,N,full text
@@ -123,3 +121,20 @@ R147,wu2026ijms,2026,System / clinical evaluation,C,N,patient,Y,N,Y,N,N,full tex
 R118,zhang2026csnet,2026,Abnormality detection,C,N,not reported,N,N,Y,N,N,abstract only
 zhang2026perturb,zhang2026perturb,2026,Abnormality detection,C,N,chromosome,N,N,Y,N,N,full text
 R078,zhong2026fl,2026,Cross-site / generalization,U,N,not reported,N,N,N,N,N,abstract only
+xu2023gimo,xu2023gimo,2023,System / clinical evaluation,C,N,not applicable,Y,N,N,N,N,full text
+steele2025gimo,steele2025gimo,2025,System / clinical evaluation,C,E,not applicable,Y,Y,N,N,N,full text
+avenarius2025gimo,avenarius2025gimo,2025,System / clinical evaluation,C,N,not applicable,Y,N,Y,N,N,full text
+ardila2025cancergenet,ardila2025cancergenet,2025,System / clinical evaluation,C,N,not applicable,N,N,N,N,N,full text
+steele2026gimo,steele2026gimo,2026,System / clinical evaluation,C,N,not applicable,Y,N,Y,N,N,full text
+burnside2026gimo,burnside2026gimo,2026,System / clinical evaluation,C,N,not applicable,Y,Y,N,N,N,full text
+R251,moazzen2019metaphase,2019,Metaphase selection,C,N,not reported,N,Y,N,N,N,abstract only
+R055,remya2020deepnet,2020,Metaphase selection,U,N,not reported,N,Y,N,N,N,abstract only
+R373,arora2021metaspread,2021,Metaphase selection,U,N,not reported,N,Y,N,N,N,abstract only
+R225,albayrak2021metaphase,2022,Metaphase selection,U,N,image,N,Y,N,N,N,abstract only
+R280,remani2022debris,2022,Metaphase selection,B,E,not reported,N,N,N,N,Y,abstract only
+R262,turkmen2023metaphase,2023,Metaphase selection,C,N,not reported,N,Y,N,N,N,abstract only
+R380,mo2023suitability,2023,Metaphase selection,U,N,not reported,N,N,N,N,N,abstract only
+R009,anjali2024analyzable,2024,Metaphase selection,P,N,not reported,N,N,N,N,N,abstract only
+R050,anjali2025preprocessing,2025,Metaphase selection,U,N,not reported,N,N,N,N,N,abstract only
+R242,arslanoglu2025sam,2025,Metaphase selection,C,N,image,N,N,N,N,N,full text
+zhou2024win,zhou2024win,2022,Cross-site / generalization,C,E,chromosome,N,N,N,Y,N,full text

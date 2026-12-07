@@ -1,11 +1,31 @@
 {
- "matched": 124,
+ "matched": 139,
  "external": [
-  110,
-  124
+  124,
+  139
  ],
  "public data": [
-  86,
-  124
- ]
+  99,
+  139
+ ],
+ "detail": {
+  "external": {
+   "tp": 5,
+   "fp": 7,
+   "fn": 8,
+   "tn": 119,
+   "agreement": 0.892,
+   "kappa": 0.341,
+   "agreement_if_none_flagged": 0.906
+  },
+  "public data": {
+   "tp": 13,
+   "fp": 6,
+   "fn": 34,
+   "tn": 86,
+   "agreement": 0.712,
+   "kappa": 0.247,
+   "agreement_if_none_flagged": 0.662
+  }
+ }
 }

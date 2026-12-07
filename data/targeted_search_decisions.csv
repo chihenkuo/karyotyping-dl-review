@@ -1,0 +1,1035 @@
+record,decision,stage,reason,agreement
+PMID34141133,exclude,title,not human chromosome images: PTEN mutation analysis,agreed
+PMID35861170,exclude,title,not human chromosome images: translocation detection from Hi-C sequencing data,agreed
+PMID37272800,exclude,title,not human chromosome images: herpesvirus molecular biology,agreed
+PMID37720047,exclude,title,not human chromosome images: neuroimaging deep learning,agreed
+PMID38291375,exclude,title,not human chromosome images: NGS copy-number detection,agreed
+PMID42687984,exclude,title,not human chromosome images: MRI radiomics of gliomas,agreed
+PMID43055753,exclude,abstract,"not human chromosome images: PubMed record of the same eLife article as W4413153407: interphase chromatin loci dynamics, not metaphase/karyotype images",agreed
+W2555344557,exclude,title,not human chromosome images: PTEN expression in endometriotic cells,agreed
+W2562747707,exclude,title,not human chromosome images: meiotic chromosome protein localization,agreed
+W2562974435,exclude,title,not human chromosome images: apolipoprotein E (clinical chemistry,agreed
+W2564333857,exclude,title,review or non-research item: editorial,agreed
+W2566141085,exclude,title,not human chromosome images: Holliday junction biochemistry,agreed
+W2568183565,exclude,abstract,review or non-research item: editorial commentary on conventional cytogenetics in myeloid neoplasms,agreed
+W2570568596,exclude,title,review or non-research item: neuroscience review,agreed
+W2573610673,exclude,title,review or non-research item: editorial on plant centromere proteins,agreed
+W2581684756,exclude,title,non-human karyotype: strawberry PRINS chromosome labelling,agreed
+W2586265179,exclude,title,not human chromosome images: clinical case report,agreed
+W2587550522,exclude,title,non-human karyotype: black fly cytotaxonomy,agreed
+W2591252417,exclude,title,not human chromosome images: plant DNA methylation,agreed
+W2592646768,exclude,title,"non-human karyotype: plant meiotic pairing, cordgrass",agreed
+W2594474098,exclude,title,not human chromosome images: QF-PCR prenatal diagnosis,agreed
+W2595884059,exclude,title,review or non-research item: commentary on prenatal screening,agreed
+W2598221142,exclude,title,not human chromosome images: Drosophila chromatin,agreed
+W2613648676,exclude,title,not human chromosome images: PTEN redox biochemistry,agreed
+W2618834601,exclude,title,not human chromosome images: archaeal cell division,agreed
+W2620711410,exclude,title,not human chromosome images: wheat gene cloning,agreed
+W2622640447,exclude,title,not human chromosome images: C,agreed
+W2626762660,exclude,title,not human chromosome images: fetal ultrasound screening,agreed
+W2732268869,exclude,title,not human chromosome images: rice genome editing,agreed
+W2732326794,exclude,title,review or non-research item: letter/comment on NIPT,agreed
+W2734761116,exclude,title,not human chromosome images: bacterial tubulin biochemistry,agreed
+W2739402166,exclude,title,not human chromosome images: insect taxonomy,agreed
+W2740288588,exclude,title,review or non-research item: review of plant meiotic centromere pairing,agreed
+W2746134458,exclude,title,not human chromosome images: PTEN gene therapy in rat liver fibrosis,agreed
+W2752373339,exclude,title,review or non-research item: plant physiology review,agreed
+W2753004361,exclude,title,not human chromosome images: prostate cancer signalling,agreed
+W2753238678,exclude,title,review or non-research item: review of plant meiotic recombination,agreed
+W2753458453,exclude,title,not human chromosome images: osteoporosis cohort profile,agreed
+W2755658206,exclude,title,not human chromosome images: oocyte meiotic maturation (actin,agreed
+W2756601894,exclude,title,non-human karyotype: wheat-rye translocation lines,agreed
+W2765376730,exclude,title,not human chromosome images: C,agreed
+W2765981931,exclude,title,not human chromosome images: mouse neuroscience,agreed
+W2766751918,exclude,title,not human chromosome images: pea genome gene selection,agreed
+W2766905306,exclude,title,not human chromosome images: telomere biology book chapter,agreed
+W2767606216,exclude,title,not human chromosome images: evolutionary genetics,agreed
+W2767893329,exclude,title,not human chromosome images: yeast meiosis cohesin (dissertation,agreed
+W2767905846,exclude,title,not human chromosome images: plant physiology review,agreed
+W2769872116,exclude,title,not human chromosome images: DJ-1 protein perspective,agreed
+W2769874277,exclude,title,not human chromosome images: protein structure,agreed
+W2777361690,exclude,title,not human chromosome images: plant embryo development thesis,agreed
+W2780135042,exclude,title,non-human karyotype: skink karyotypes,agreed
+W2782620996,exclude,title,not human chromosome images: moss cell division,agreed
+W2783150077,exclude,title,not human chromosome images: computer-network intrusion anomaly detection,agreed
+W2783713187,exclude,abstract,no deep learning: clinical prognostic study of 604 primary myelofibrosis patients asking whether the number of metaphases analysed affects the prognostic ...,agreed
+W2788244037,exclude,title,not human chromosome images: meiotic nucleus biophysics,agreed
+W2789815138,exclude,abstract,review or non-research item: opinion piece on a prenatal diagnosis paradigm (molecular testing),agreed
+W2789869030,exclude,title,not human chromosome images: rice meiosis book chapter,agreed
+W2790077275,exclude,title,not human chromosome images: human oocyte kinetochore imaging thesis,agreed
+W2790077942,exclude,title,not human chromosome images: renal molecular biology,agreed
+W2790813738,exclude,title,not human chromosome images: bacterial genomics,agreed
+W2791189016,exclude,title,not human chromosome images: neurology commentary,agreed
+W2792238586,exclude,title,review or non-research item: editorial,agreed
+W2795452451,exclude,title,review or non-research item: review on monosomy 7,agreed
+W2795922984,exclude,title,not human chromosome images: SNP microarray in fetal CNS abnormality,agreed
+W2801472330,exclude,title,not human chromosome images: microsatellite recombination genomics,agreed
+W2802180712,exclude,title,not human chromosome images: HUVEC cell biology,agreed
+W2803289475,exclude,title,not human chromosome images: mouse prostate organoid signalling study (conference abstract),agreed
+W2804899715,exclude,title,"non-human karyotype: plant cytogenetics, Anacyclus",agreed
+W2805177775,exclude,title,not human chromosome images: bacterial cytoskeleton thesis,agreed
+W2806102408,exclude,title,not human chromosome images: DNA repair thesis,agreed
+W2806783680,exclude,title,non-human karyotype: silvered-leaf monkey chromosomes,agreed
+W2808741218,exclude,title,not human chromosome images: potato transcription factors,agreed
+W2808840352,exclude,title,not human chromosome images: Schwann cell line,agreed
+W2809458640,exclude,title,not human chromosome images: maize recombination,agreed
+W2810993021,exclude,title,review or non-research item: review on TSPY/TSPX in oncogenesis,agreed
+W2883598560,exclude,title,"non-human karyotype: plant, Calydorea",agreed
+W2883754495,exclude,title,not human chromosome images: CASR mutation clinical genetics,agreed
+W2884194625,exclude,title,not human chromosome images: prostate cancer cell metabolism,agreed
+W2885176147,exclude,abstract,"not human chromosome images: 2017 dissertation on Hi-C contact matrices and 3D genome structure: HiCPlus, Siamese denoising, HiCComp",agreed
+W2886683114,exclude,title,"not human chromosome images: NIPT, no chromosome images",agreed
+W2887221250,exclude,title,not human chromosome images: centromere biology in yeast,agreed
+W2887662642,exclude,title,"not human chromosome images: multiple myeloma intratumor heterogeneity, FACS/FISH/genomics (conference abstract)",agreed
+W2888216293,exclude,title,review or non-research item: review of mitotic and meiotic presynaptic complexes,agreed
+W2888383328,exclude,title,not human chromosome images: neural regeneration perspective,agreed
+W2889409241,exclude,title,not human chromosome images: bacterial SCCmec genomics,agreed
+W2892139383,exclude,title,not human chromosome images: lymphoma miRNA signalling,agreed
+W2892939929,exclude,title,not human chromosome images: tomato receptors (dissertation,agreed
+W2893234228,exclude,full text,review or non-research item: 3-page commentary on sequencing-based detection of leukemia translocations (Crossref metadata,agreed
+W2895002375,exclude,title,not human chromosome images: pineal tumor case,agreed
+W2895968187,exclude,title,"not human chromosome images: loss of chromosome Y in leukocytes and macular degeneration, assessed from genotype data",agreed
+W2896424127,exclude,title,not human chromosome images: genetic screen for meiotic cohesin regulators,agreed
+W2896742039,exclude,title,not human chromosome images: clinical case report of hepatic adrenocortical carcinoma,agreed
+W2898447762,exclude,title,not human chromosome images: BRCA2 molecular biology thesis,agreed
+W2899167206,exclude,title,not human chromosome images: yeast meiosis,agreed
+W2899886666,exclude,title,not human chromosome images: yeast meiosis (dissertation,agreed
+W2900598790,exclude,title,conference abstract without clinical evaluation results: Annals of Oncology 2018 meeting abstract on conventional cytogenetic abnormalities in gastric cancer cell lines and ascites,agreed
+W2902198176,exclude,title,not human chromosome images: prognostic analysis of monosomy 7 in AML from karyotype results,agreed
+W2902394612,exclude,title,review or non-research item: review on aplastic and hypoplastic anemias,agreed
+W2902627262,exclude,title,not human chromosome images: yeast meiosis,agreed
+W2902654722,exclude,title,non-human karyotype: Aegilops genome and karyotype repatterning,agreed
+W2902670074,exclude,title,non-human karyotype: plant polyploid meiosis,agreed
+W2903488215,exclude,title,review or non-research item: review of immune-modulatory approaches in MDS,agreed
+W2903774864,exclude,title,not human chromosome images: chickpea flowering genes (dissertation,agreed
+W2903920099,exclude,title,not human chromosome images: personalized prediction model for MDS risk stratification on clinical/genomic variables,agreed
+W2904692270,exclude,title,review or non-research item: review of meiotic spindle checkpoint,agreed
+W2906695778,exclude,title,not human chromosome images: personalized post-transplant outcome prediction model for MDS (CIBMTR),agreed
+W2907400021,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W2908280849,exclude,title,not human chromosome images: genomic biomarkers of lenalidomide response in non-del(5q) MDS,agreed
+W2909537951,exclude,title,not human chromosome images: zebrafish meiosis,agreed
+W2909632012,exclude,title,not human chromosome images: wood biology,agreed
+W2911519605,exclude,title,not human chromosome images: equine microRNA,agreed
+W2911540414,exclude,title,not human chromosome images: E,agreed
+W2912461604,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W2913140773,exclude,title,not human chromosome images: deep BiLSTM relapse/mortality prediction from clinical data in AML,agreed
+W2913878929,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W2914040045,exclude,title,not human chromosome images: Blood meeting abstract on EZH2 mutations and clinical outcome in 1604 AML patients,agreed
+W2914176455,exclude,title,not human chromosome images: clinical prognostic model of leukemia-free survival after haploidentical transplant,agreed
+W2914276911,exclude,title,non-human karyotype: catfish hybrid meiosis,agreed
+W2921030816,exclude,title,review or non-research item: editorial,agreed
+W2921600473,exclude,title,not human chromosome images: 3D chromatin organization,agreed
+W2923704300,exclude,title,not human chromosome images: colorectal cancer cell biology,agreed
+W2925314640,exclude,title,not human chromosome images: chromosomal microarray in fetuses,agreed
+W2927239903,exclude,title,not human chromosome images: DNA repair cell biology,agreed
+W2927595450,exclude,title,"non-human karyotype: fish, swamp eel",agreed
+W2929688947,exclude,title,review or non-research item: review of aging research in China,agreed
+W2930361452,exclude,title,not human chromosome images: Xenopus egg extract cell biology,agreed
+W2931061655,exclude,title,not human chromosome images: miRNA/PTEN in esophageal cancer,agreed
+W2936006623,exclude,title,not human chromosome images: bacterial genomics,agreed
+W2937939603,exclude,title,not human chromosome images: lipid metabolism study,agreed
+W2938040909,exclude,title,not human chromosome images: immunosuppression and NK cells as survival biomarker in AML bone marrow,agreed
+W2941777578,exclude,title,not human chromosome images: cyanobacterial chromosome replication,agreed
+W2942689402,exclude,title,not human chromosome images: Drosophila DNA repair,agreed
+W2942817523,exclude,title,not human chromosome images: telomere length in snakes,agreed
+W2943230636,exclude,title,not human chromosome images: molecular characterization of normal-karyotype AML,agreed
+W2946301724,exclude,title,not human chromosome images: NGS of IVF embryos,agreed
+W2946937745,exclude,title,not human chromosome images: Brassica meiotic crossovers,agreed
+W2947151485,exclude,abstract,not human chromosome images: first-trimester fetal ultrasound images used to classify trisomy 13/18/21 risk with a neural network,agreed
+W2947357914,exclude,title,not human chromosome images: Drosophila meiosis,agreed
+W2947820724,exclude,title,not human chromosome images: fetal postmortem MRI,agreed
+W2948484600,exclude,abstract,review or non-research item: editorial/perspective on single-cell AML hierarchies (HemaSphere 2019,agreed
+W2949144044,exclude,abstract,"not human chromosome images: CNN (Inception V3) on whole-slide bone marrow aspirate smear images to predict PML-RARA/APL and karyotype categories, not chromosome images",agreed
+W2951595802,exclude,abstract,"not human chromosome images: deep learning on molecular markers and cytogenetic results to classify MPN subtypes (372 samples, WGS)",agreed
+W2951744405,exclude,title,not human chromosome images: population genetics,agreed
+W2951853738,exclude,title,not human chromosome images: population genetics,agreed
+W2952084275,exclude,title,not human chromosome images: role of CXCL4 in primary myelofibrosis (laboratory biology),agreed
+W2952540588,exclude,title,not human chromosome images: yeast meiosis synaptonemal complex,agreed
+W2953378796,exclude,title,not human chromosome images: genomic landscape of Waldenstrom macroglobulinemia,agreed
+W2953388745,exclude,title,non-human karyotype: fungal supernumerary chromosomes,agreed
+W2953725473,exclude,title,review or non-research item: review of CTX phage,agreed
+W2954052046,exclude,title,not human chromosome images: mouse neuroscience,agreed
+W2954931999,exclude,title,not human chromosome images: X chromosome and growth (dissertation,agreed
+W2966343396,exclude,title,not human chromosome images: C,agreed
+W2966833955,exclude,abstract,no deep learning: retrospective clinical/molecular series of 45 myeloid neoplasm patients with i(X)(p10)/idic(X)(q13),agreed
+W2967474357,exclude,title,not human chromosome images: bacterial cell-division protein,agreed
+W2967718735,exclude,title,not human chromosome images: mutational landscape of hybrid genomes (sequencing,agreed
+W2968248209,exclude,title,non-human karyotype: killifish sex chromosomes,agreed
+W2969231565,exclude,title,not human chromosome images: jewel wasp spermatogenesis,agreed
+W2969326514,exclude,title,not human chromosome images: Arabidopsis meiotic recombination,agreed
+W2969376351,exclude,title,not human chromosome images: C,agreed
+W2970088372,exclude,title,non-human karyotype: Eleutherine plant karyotypes,agreed
+W2970185202,exclude,title,not human chromosome images: yeast meiosis thesis,agreed
+W2972820619,exclude,title,non-human karyotype: genotoxicity (chromosomal aberration) assay in tilapia fish,agreed
+W2973031262,exclude,title,not human chromosome images: bacterial gene expression,agreed
+W2975955433,exclude,title,not human chromosome images: Candida mitotic recombination,agreed
+W2976532759,exclude,title,not human chromosome images: plant biology,agreed
+W2976997841,exclude,title,"not human chromosome images: deep learning on clinical and genetic markers to distinguish PV, PMF and ET",agreed
+W2977313103,exclude,abstract,not human chromosome images: QF-PCR and SNP array on chorionic villi (conference abstract),agreed
+W2979445195,exclude,title,not human chromosome images: uniparental disomy from genotype data,agreed
+W2979874571,exclude,title,not human chromosome images: yeast meiotic crossover regulation,agreed
+W2980324750,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W2980583690,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W2980618329,exclude,title,not human chromosome images: FISH abnormality frequencies across race/ethnicity in myeloma,agreed
+W2980896116,exclude,title,review or non-research item: review on ATR kinase activation,agreed
+W2981000066,exclude,title,non-human karyotype: NOR sites in monkey frogs,agreed
+W2981035718,exclude,title,review or non-research item: journal anniversary editorial,agreed
+W2982764014,exclude,title,not human chromosome images: AI risk-stratification model for AML built on clinical/genomic variables,agreed
+W2982797651,exclude,title,not human chromosome images: single-centre clinical outcomes of TP53-mutated AML/MDS,agreed
+W2983181077,exclude,title,"not human chromosome images: clinical prognosis study of isolated trisomy 11 (karyotype results only, no image analysis or deep learning",agreed
+W2983847385,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W2984027395,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W2984047885,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W2984720489,exclude,title,not human chromosome images: sequencing-based detection of somatic genomic rearrangements (Blood meeting abstract,agreed
+W2984920087,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W2984934468,exclude,title,not human chromosome images: AML drug meeting abstract,agreed
+W2985360588,exclude,title,not human chromosome images: laboratory biology of DLK1-DIO3 microRNA in leukemogenesis,agreed
+W2985993595,exclude,title,"conference abstract without clinical evaluation results: Blood 2019 meeting abstract on sex differences in cytogenetic/FISH abnormality frequency in myeloma, no AI karyotyping",agreed
+W2986161660,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W2986596172,exclude,title,not human chromosome images: Candida recombination,agreed
+W2986704818,exclude,title,"not human chromosome images: SNP-array signatures of ploidy groups (copy-number data, no chromosome images",agreed
+W2987462417,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W2987485492,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W2987590186,exclude,abstract,"not human chromosome images: CNN plus XGBoost on about 704,000 peripheral-blood-smear cell images to diagnose MDS vs aplastic anaemia (Blood 2019 suppl.)",agreed
+W2987630970,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W2987761897,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W2987869586,exclude,title,not human chromosome images: genome-wide methylation (DREAM) stratification of JMML,agreed
+W2987977346,exclude,title,not human chromosome images: ML and genome sequencing to discriminate AML from MDS by blast count,agreed
+W2988153986,exclude,title,not human chromosome images: single-centre clinical experience with immune checkpoint inhibitors in AML/MDS,agreed
+W2988532892,exclude,title,not human chromosome images: molecular study meeting abstract,agreed
+W2989160320,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W2989473767,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W2989944973,exclude,title,not human chromosome images: histone PTM and DNA repair,agreed
+W2990347037,exclude,abstract,no deep learning: G-banding and FISH cytogenetic study of 9 gastric cancer ascites samples with statistical clustering of the abnormalities,agreed
+W2990660029,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W2991607515,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W2994500217,exclude,title,review or non-research item: response letter on mouse miRNAs,agreed
+W2995682868,exclude,title,not human chromosome images: epidemiology of second malignancies in Medicare MPN patients on hydroxyurea,agreed
+W2998710049,exclude,title,review or non-research item: editorial on plant RNA biology,agreed
+W2998814497,exclude,title,not human chromosome images: Y-chromosome haplotypes,agreed
+W2998849294,exclude,title,not human chromosome images: rice epigenomic platform,agreed
+W2999053624,exclude,title,non-human karyotype: frog karyotype,agreed
+W2999829375,exclude,title,not human chromosome images: yeast complementation,agreed
+W3001123778,exclude,title,not human chromosome images: bacterial transcriptomics,agreed
+W3002402595,exclude,title,not human chromosome images: Drosophila DNA repair,agreed
+W3004228729,exclude,title,not human chromosome images: walnut genome assembly,agreed
+W3004638883,exclude,title,not human chromosome images: polymer model of genome organisation,agreed
+W3004757485,exclude,title,not human chromosome images: bacterial antibiotic-resistance enzyme,agreed
+W3004867642,exclude,title,not human chromosome images: dynein motility biophysics,agreed
+W3006598714,exclude,title,review or non-research item: editorial on REC8 cohesin in plants,agreed
+W3007725319,exclude,title,not human chromosome images: Drosophila mutagenesis,agreed
+W3009207419,exclude,title,"not human chromosome images: clinical MDS blast immunophenotype/karyotype outcome study, no image analysis",agreed
+W3016270629,exclude,title,review or non-research item: editorial,agreed
+W3017154794,exclude,title,not human chromosome images: yeast meiotic recombination,agreed
+W3017312365,exclude,title,not human chromosome images: bacterial chromosome SMC review,agreed
+W3020345306,exclude,title,not human chromosome images: histone gene regulation,agreed
+W3020501147,exclude,title,not human chromosome images: viruses in skin neoplasms,agreed
+W3022637303,exclude,title,not human chromosome images: fungal evolution thesis,agreed
+W3023073538,exclude,title,not human chromosome images: mouse endocrinology meeting abstract,agreed
+W3024219045,exclude,title,non-human karyotype: rice meiosis,agreed
+W3027207736,exclude,title,not human chromosome images: Pseudomonas proteases,agreed
+W3029526682,exclude,title,not human chromosome images: fetal brain ultrasound,agreed
+W3033323575,exclude,title,not human chromosome images: COVID-19 pharmacology,agreed
+W3033367764,exclude,title,not human chromosome images: hybrid meiosis in animals,agreed
+W3034293221,exclude,title,not human chromosome images: wheat defence-response gene,agreed
+W3034499980,exclude,title,"non-human karyotype: plant meiosis, xBrassicoraphanus",agreed
+W3035617034,exclude,title,not human chromosome images: CGC 2020 meeting abstract on a cancer-cytogenetics knowledgebase with machine learning for clinical report interpretation (BioDiscovery-led),agreed
+W3036211490,exclude,title,not human chromosome images: plant meiotic HORMA protein,agreed
+W3036256434,exclude,title,not human chromosome images: wheat chromatin accessibility genomics,agreed
+W3037699413,exclude,title,not human chromosome images: Arabidopsis DNA methylation and meiotic crossover,agreed
+W3041108982,exclude,title,not human chromosome images: starfish oocyte meiosis,agreed
+W3041820325,exclude,title,not human chromosome images: gene mutation case report,agreed
+W3043459184,exclude,title,not human chromosome images: CDC20 mutations in oocyte maturation (oocyte/embryo,agreed
+W3045651759,exclude,title,not human chromosome images: C,agreed
+W3047062325,exclude,title,not human chromosome images: melanoma molecular biology,agreed
+W3047736396,exclude,title,"conference abstract without clinical evaluation results: Blood 2020 meeting abstract on CML transcript type, obesity and outcome",agreed
+W3047848051,exclude,title,not human chromosome images: bacterial plasmid genomics,agreed
+W3047901547,exclude,title,not human chromosome images: virology thesis,agreed
+W3048846486,exclude,title,not human chromosome images: drug discovery (dissertation,agreed
+W3080074763,exclude,title,not human chromosome images: rice meiosis gene knockout,agreed
+W3083417945,exclude,title,not human chromosome images: glioblastoma cell lines,agreed
+W3083472411,exclude,title,not human chromosome images: insect GABA receptor genetics,agreed
+W3088225858,exclude,title,not human chromosome images: C,agreed
+W3088319051,exclude,title,not human chromosome images: bacterial resistance genes,agreed
+W3088583070,exclude,title,review or non-research item: review on bacterial histone-like proteins,agreed
+W3089276795,exclude,title,not human chromosome images: single-molecule DNA repair (dissertation,agreed
+W3090194968,exclude,title,not human chromosome images: bitter gourd domestication (plant genomics letter,agreed
+W3092903501,exclude,title,not human chromosome images: meiotic crossover biology (mouse,agreed
+W3093456715,exclude,title,not human chromosome images: fungal genomics,agreed
+W3094503725,exclude,title,not human chromosome images: astroglia signaling study,agreed
+W3094764486,exclude,title,not human chromosome images: deep learning on cell morphology of acute promyelocytic leukemia,agreed
+W3094830781,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W3094833081,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W3095333026,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W3095468262,exclude,title,not human chromosome images: leucocyte cell population data/scattergrams for APL,agreed
+W3095845450,exclude,title,not human chromosome images: laboratory/biological study without chromosome image analysis or deep learning,agreed
+W3095976369,exclude,abstract,"no deep learning: clinical case report of secondary JMML in congenital amegakaryocytic thrombocytopenia, no image analysis",agreed
+W3096326233,exclude,title,not human chromosome images: deep multi-omics profiling of poor-risk AML,agreed
+W3096531200,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W3096727112,exclude,title,not human chromosome images: genomic profiling of functional high-risk myeloma,agreed
+W3096793738,exclude,title,not human chromosome images: explainable AI on genotype-phenotype data in myeloid malignancies,agreed
+W3096833184,exclude,title,not human chromosome images: genomic ancestry in B-cell lymphoid malignancies,agreed
+W3096967694,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W3097048010,exclude,title,not human chromosome images: machine-learning flow cytometry diagnostics in MDS,agreed
+W3097098038,exclude,title,not human chromosome images: immunohistochemistry,agreed
+W3097110025,exclude,title,not human chromosome images: ML prediction of gene mutations from flow-cytometry immunophenotyping,agreed
+W3097343951,exclude,title,non-human karyotype: cyprinid fish karyotypes,agreed
+W3097855301,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W3098832550,exclude,title,not human chromosome images: meiotic desynapsis and segregation in mouse and human spermatocytes (meiosis imaging),agreed
+W3099576233,exclude,title,not human chromosome images: glioblastoma molecular evolution,agreed
+W3107143689,exclude,title,review or non-research item: surgical commentary,agreed
+W3107440546,exclude,title,not human chromosome images: PIK3CA/PTEN biomarkers in oral cancer,agreed
+W3110918148,exclude,title,not human chromosome images: fungal telomere proteins,agreed
+W3111184799,exclude,title,not human chromosome images: NLP analysis of patient forum posts,agreed
+W3112586755,exclude,title,not human chromosome images: AML drug meeting abstract,agreed
+W3113213627,exclude,abstract,not human chromosome images: bioRxiv algorithm for longest common exemplar gene-order subsequences between human and gorilla genomes,agreed
+W3115898646,exclude,title,not human chromosome images: fetal ultrasound screening,agreed
+W3120149338,exclude,title,review or non-research item: review of 3p-deletion syndrome adhesion molecules,agreed
+W3122766521,exclude,title,not human chromosome images: meiosis in C,agreed
+W3124923326,exclude,title,not human chromosome images: C,agreed
+W3126239043,exclude,title,not human chromosome images: AKR1C3 in malignancy,agreed
+W3126807038,exclude,title,not human chromosome images: maize recombination,agreed
+W3126818830,exclude,title,not human chromosome images: wheat epigenome,agreed
+W3126880830,exclude,title,"not human chromosome images: clinical/biological study of t(8;16) AML, no image analysis or deep learning",agreed
+W3129028989,exclude,title,not human chromosome images: plant genetics,agreed
+W3133076812,exclude,title,not human chromosome images: bacterial DNA polymerase,agreed
+W3133831092,exclude,title,not human chromosome images: NIPT regulation,agreed
+W3133907890,exclude,title,not human chromosome images: hippocampal neurogenesis,agreed
+W3134655720,exclude,title,not human chromosome images: protein biochemistry,agreed
+W3144197702,exclude,abstract,not human chromosome images: PhD dissertation on END-seq/EdU-seq sequencing-based mapping of DNA breaks in meiosis and mitosis,agreed
+W3150696273,exclude,title,not human chromosome images: laboratory study of CBFb-SMMHC inhibition and chromatin dynamics in inv(16) leukemia,agreed
+W3153661129,exclude,title,not human chromosome images: Kinetoplastida kinetochore proteins,agreed
+W3157248660,exclude,title,not human chromosome images: thesis on Y-chromosome gene expression (transcriptomics,agreed
+W3158784919,exclude,title,not human chromosome images: mouse endocrinology meeting abstract,agreed
+W3159217569,exclude,title,review or non-research item: systematic review/meta-analysis of ICSI and chromosome abnormalities,agreed
+W3159831114,exclude,title,not human chromosome images: cancer nanomedicine,agreed
+W3161247865,exclude,title,not human chromosome images: plant gene family,agreed
+W3163380552,exclude,title,not human chromosome images: ortholog identification and genome alignment software,agreed
+W3163410310,exclude,title,not human chromosome images: bacterial plasmid genomics,agreed
+W3164668185,exclude,title,not human chromosome images: bacterial genome sequence,agreed
+W3164740578,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W3165653218,exclude,title,non-human karyotype: Brassica allotriploid meiosis,agreed
+W3166395338,exclude,title,not human chromosome images: DNA methylation in AML,agreed
+W3168681870,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W3169362489,exclude,title,review or non-research item: editorial on myeloma immunotherapy,agreed
+W3169374793,exclude,title,review or non-research item: clinical guideline on MDS,agreed
+W3169895944,exclude,title,"review or non-research item: literature review of QF-PCR prenatal diagnosis, no chromosome images",agreed
+W3171085018,exclude,title,not human chromosome images: wheat disease-resistance genes,agreed
+W3173750894,exclude,title,not human chromosome images: MRI radiogenomics,agreed
+W3176340263,exclude,title,non-human karyotype: cereal meiosis chromatin,agreed
+W3176687398,exclude,title,not human chromosome images: clinical outcomes of microtransplantation in older AML patients,agreed
+W3177292397,exclude,abstract,conference abstract without clinical evaluation results: Hematological Oncology 2021 meeting abstract on copy-number analysis of Burkitt lymphoma genomes,agreed
+W3177740506,exclude,title,not human chromosome images: soybean transcriptomics,agreed
+W3180477372,exclude,title,not human chromosome images: C,agreed
+W3182054559,exclude,title,not human chromosome images: BBX/PLK1 mitotic entry and exit cell biology (conference abstract),agreed
+W3185121091,exclude,title,not human chromosome images: ADCY5 variant clinical genetics,agreed
+W3186927572,exclude,title,not human chromosome images: Drosophila meiotic pairing,agreed
+W3187365259,exclude,title,not human chromosome images: SNP microarray in prenatal diagnosis,agreed
+W3188098819,exclude,title,not human chromosome images: C,agreed
+W3188113104,exclude,title,not human chromosome images: neuromuscular disease review,agreed
+W3193372782,exclude,title,not human chromosome images: PTEN deubiquitinase in lung cancer,agreed
+W3197539108,exclude,title,not human chromosome images: mouse cardiovascular genetics (GDF11,agreed
+W3199772356,exclude,abstract,no deep learning: counting of satellite associations of acrocentric chromosomes in lung cancer patients vs controls,agreed
+W3204489319,exclude,title,not human chromosome images: Arabidopsis genome stability,agreed
+W3206497266,exclude,title,not human chromosome images: clinical case report,agreed
+W3206684239,exclude,title,not human chromosome images: mouse prostate cancer metabolome,agreed
+W3211364226,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W3211494155,exclude,title,not human chromosome images: copy-number alteration analysis in myeloma,agreed
+W3211503756,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W3211625813,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W3211828615,exclude,title,not human chromosome images: AI predictive models for AML on clinical/genomic variables,agreed
+W3211911048,exclude,title,not human chromosome images: transfer-learning prognosis model in myeloma on clinical/omics data,agreed
+W3211947044,exclude,title,not human chromosome images: single-cell transcriptomic/proteomic analysis of AML with chromosome 7 abnormalities,agreed
+W3212085791,exclude,title,not human chromosome images: Blood meeting abstract on genomic heterogeneity and clonal evolution in high hyperdiploid childhood ALL,agreed
+W3212111792,exclude,title,not human chromosome images: flow-cytometry immunophenotypic markers for B-cell lymphoproliferative disorders,agreed
+W3212343847,exclude,title,not human chromosome images: C,agreed
+W3212453501,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W3212530339,exclude,title,not human chromosome images: ML-derived molecular classification scheme with prognostic significance,agreed
+W3212728794,exclude,title,not human chromosome images: comorbidities and CAR-T outcomes in DLBCL (earlier version),agreed
+W3212896476,exclude,title,not human chromosome images: nucleotide editor/inflammation-based scoring system for myeloma risk,agreed
+W3213163183,exclude,title,not human chromosome images: laboratory drug-combination study in TKI-resistant CML,agreed
+W3213200914,exclude,title,not human chromosome images: transcriptomic classifier for AML drug sensitivity,agreed
+W3213205992,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W3213538960,exclude,title,not human chromosome images: ML model on tumour and immune biomarkers to predict MRD in myeloma,agreed
+W3213666913,exclude,title,not human chromosome images: ML tool (Harmony) to predict AML relapse from clinical/genomic variables,agreed
+W3214298631,exclude,title,not human chromosome images: C,agreed
+W3214305380,exclude,title,not human chromosome images: computational omics biosimulation (Cellworks) for azacitidine response in MDS,agreed
+W3214705636,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W3214726829,exclude,title,not human chromosome images: laboratory study of autophagy blockade in myeloma cells,agreed
+W3214883586,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W3214996575,exclude,title,not human chromosome images: computational omics biosimulation (Cellworks) for MEC therapy in R/R AML,agreed
+W3215488881,exclude,title,not human chromosome images: NGS-based DNA/RNA biomarker detection in ALL,agreed
+W3215580057,exclude,title,not human chromosome images: Arabidopsis kinetochore protein,agreed
+W3216609263,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W3217083736,exclude,title,review or non-research item: eLife decision letter,agreed
+W3217227980,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W3217766765,exclude,title,not human chromosome images: novel biological disease stratifier for myeloma risk subgroups,agreed
+W4200050567,exclude,title,review or non-research item: keyword index,agreed
+W4200363183,exclude,title,not human chromosome images: bacterial cell division,agreed
+W4200439401,exclude,title,not human chromosome images: ML model on tumour and immune biomarkers to predict MRD in myeloma (ASH version),agreed
+W4200511534,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4200540129,exclude,title,not human chromosome images: clinical genetics of dystonia,agreed
+W4200566340,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4205090140,exclude,title,review or non-research item: literature highlights,agreed
+W4205124346,exclude,title,"not human chromosome images: liver cancer immunology, mouse models (conference abstract)",agreed
+W4205242883,exclude,title,review or non-research item: eLife decision letter,agreed
+W4205551113,exclude,title,not human chromosome images: whole-genome sequencing in newborns,agreed
+W4206039894,exclude,title,review or non-research item: eLife decision letter,agreed
+W4206111042,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4206157961,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4206303281,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4206363042,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4206413156,exclude,title,review or non-research item: eLife decision letter,agreed
+W4206529803,exclude,title,not human chromosome images: plant PTEN gene evolution,agreed
+W4206545033,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4206709677,exclude,title,review or non-research item: eLife decision letter,agreed
+W4206804413,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4206949196,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W4207045122,exclude,title,not human chromosome images: bone marrow stromal cell study,agreed
+W4210323866,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4210677174,exclude,title,not human chromosome images: C,agreed
+W4210694092,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4210735940,exclude,title,review or non-research item: eLife decision letter,agreed
+W4211081209,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4211094129,exclude,title,review or non-research item: eLife decision letter,agreed
+W4211138936,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4211246337,exclude,title,not human chromosome images: bacterial mutagenesis genes,agreed
+W4212763753,exclude,title,not human chromosome images: C,agreed
+W4212823528,exclude,title,non-human karyotype: bat cytogenetics,agreed
+W4212866626,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4212944664,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4212973881,exclude,title,not human chromosome images: APC2 in colorectal cancer,agreed
+W4212990195,exclude,title,review or non-research item: eLife decision letter,agreed
+W4213084399,exclude,title,not human chromosome images: fungal meiotic drive gene,agreed
+W4220667759,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4220675015,exclude,title,not human chromosome images: meiotic chromatin architecture,agreed
+W4220716361,exclude,title,not human chromosome images: NIPT copy-number variants,agreed
+W4220725413,exclude,title,non-human karyotype: ant chromosomes,agreed
+W4220892515,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4223990635,exclude,title,not human chromosome images: plant genome,agreed
+W4224433798,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4224443384,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4224879659,exclude,title,review or non-research item: eLife decision letter,agreed
+W4225009724,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4225281773,exclude,title,not human chromosome images: bacterial genetics,agreed
+W4225305688,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4225376812,exclude,title,not human chromosome images: PTEN mutation computational modelling,agreed
+W4225766284,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4226088676,exclude,title,review or non-research item: eLife decision letter,agreed
+W4226203760,exclude,title,not human chromosome images: Arabidopsis fluorescent pollen tetrad analysis,agreed
+W4229062181,exclude,title,review or non-research item: review of chicken MHC genes,agreed
+W4229367384,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4229374576,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4229378549,exclude,title,review or non-research item: eLife decision letter,agreed
+W4234329718,exclude,title,non-human karyotype: NOR sites in monkey frogs (duplicate record of W2981000066,agreed
+W4236069138,exclude,title,not human chromosome images: bacterial transporter thesis,agreed
+W4237305778,exclude,title,review or non-research item: short primer on supergenes,agreed
+W4243709591,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4244254797,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4246424504,exclude,title,review or non-research item: eLife decision letter,agreed
+W4247121071,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W4249415578,exclude,title,review or non-research item: authors' response letter on antibiotic susceptibility,agreed
+W4249559743,exclude,abstract,"review or non-research item: book chapter 'Computer imaging' in the AGT Cytogenetics Laboratory Manual, 4th ed., describing CytoVision use",agreed
+W4249984888,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W4252431845,exclude,title,review or non-research item: Faculty Opinions recommendation,agreed
+W4253014152,exclude,abstract,review or non-research item: paratext of a review on PTEN modulators,agreed
+W4253050925,exclude,title,review or non-research item: editorial,agreed
+W4253546411,exclude,title,review or non-research item: Faculty Opinions recommendation,agreed
+W4253607433,exclude,title,review or non-research item: journal highlights section,agreed
+W4254331924,exclude,title,review or non-research item: journal highlights section,agreed
+W4280520981,exclude,title,not human chromosome images: bacterial DNA replication,agreed
+W4280533659,exclude,title,not human chromosome images: astrocytic PTEN and neuropathic pain,agreed
+W4281676173,exclude,title,not human chromosome images: pseudogenes in genetic analysis,agreed
+W4282567528,exclude,title,review or non-research item: eLife decision letter,agreed
+W4282824821,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4282835036,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4282940976,exclude,title,not human chromosome images: C,agreed
+W4283320602,exclude,abstract,"not human chromosome images: deep-learning morphological profiling of ex vivo drug-treated AML cells (immunofluorescence), not metaphase chromosomes",agreed
+W4283332232,exclude,abstract,not human chromosome images: noncoding RNA deregulation and azacitidine response in MDS/AML from RNA-seq,agreed
+W4283364879,exclude,abstract,not human chromosome images: image-based high-content drug sensitivity screening of PDX ALL cells,agreed
+W4283593702,exclude,title,non-human karyotype: Arabidopsis meiosis,agreed
+W4283647138,exclude,title,review or non-research item: eLife decision letter,agreed
+W4283654760,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4283657361,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4283716063,exclude,title,not human chromosome images: neonatal care article,agreed
+W4284971245,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4284972841,exclude,title,review or non-research item: eLife decision letter,agreed
+W4284974351,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4285101046,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4285104076,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4285104087,exclude,title,review or non-research item: eLife decision letter,agreed
+W4285383161,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4285383196,exclude,title,review or non-research item: eLife decision letter,agreed
+W4285730598,exclude,title,not human chromosome images: fission yeast mitosis,agreed
+W4286279540,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4286300724,exclude,title,review or non-research item: eLife decision letter,agreed
+W4286300725,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4287147406,exclude,title,not human chromosome images: Arabidopsis CDC20 biochemistry,agreed
+W4288040687,exclude,title,review or non-research item: journal archive highlights,agreed
+W4288048505,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4288048608,exclude,title,review or non-research item: eLife decision letter,agreed
+W4288048609,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4290493706,exclude,title,not human chromosome images: cardiomyocyte signaling,agreed
+W4290851454,exclude,abstract,"not human chromosome images: Mus musculus premeiotic/meiotic homolog pairing studied by 3D-FISH chromosome painting, no deep learning",agreed
+W4292379480,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4293073976,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4293089245,exclude,title,not human chromosome images: maize gene editing,agreed
+W4293233906,exclude,title,review or non-research item: eLife decision letter,agreed
+W4293233927,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4294233548,exclude,title,not human chromosome images: lncRNA pathway in osteogenesis,agreed
+W4294791347,exclude,full text,not human chromosome images: ICANN 2022 paper on phenotype anomaly detection in biological dynamics data with a deep generative model,agreed
+W4295812397,exclude,title,not human chromosome images: C,agreed
+W4295834486,include,abstract,included as kumar2022ssrn,agreed
+W4295897815,exclude,title,not human chromosome images: clinical case report of 17q12 deletion,agreed
+W4295899897,exclude,title,not human chromosome images: plant genetic screen,agreed
+W4296532470,exclude,title,not human chromosome images: STR loci allele imbalance (molecular assay,agreed
+W4297676838,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4297676841,exclude,title,review or non-research item: eLife decision letter,agreed
+W4297676842,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4297937002,exclude,abstract,other cytogenetic assay: patent record on chromosome-specific FISH staining probes for biological dosimetry and tumour/prenatal cytogenetics,agreed
+W4298222847,exclude,abstract,other cytogenetic assay: patent record on nucleic-acid probe compositions for chromosome-specific in situ hybridisation staining,agreed
+W4300930402,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4301021547,exclude,title,review or non-research item: eLife decision letter,agreed
+W4304992143,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4306668358,exclude,title,not human chromosome images: Drosophila male meiosis,agreed
+W4307748174,exclude,title,not human chromosome images: sonographic case abstract of trisomy 13 mosaicism,agreed
+W4308189381,exclude,title,not human chromosome images: telomere ecology,agreed
+W4308294014,exclude,title,not human chromosome images: fungal synteny evolution,agreed
+W4308948167,exclude,title,not human chromosome images: Drosophila meiosis,agreed
+W4308952054,exclude,title,non-human karyotype: wheat meiosis mutants,agreed
+W4310096992,exclude,title,not human chromosome images: personalized prediction model for TP53-wild-type therapy-related myeloid neoplasms,agreed
+W4310097004,exclude,title,not human chromosome images: ML on histopathology images to predict myeloma t(11;14),agreed
+W4310098624,exclude,title,not human chromosome images: laboratory study of mitochondrial RNA degradosome inhibition in AML cells,agreed
+W4310098632,exclude,title,not human chromosome images: laboratory/biological study without chromosome image analysis or deep learning,agreed
+W4310099122,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4310102725,exclude,title,not human chromosome images: laboratory study of intracellular IL-23R in AML viability and mitotic spindle formation,agreed
+W4310103213,exclude,title,not human chromosome images: laboratory/biological study without chromosome image analysis or deep learning,agreed
+W4310105105,exclude,title,not human chromosome images: gene-expression subset of TP53-mutant-like AML,agreed
+W4310105267,exclude,title,not human chromosome images: multimodal/federated ML on clinical and genomic data in myeloid neoplasms,agreed
+W4310106215,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4310107910,exclude,title,not human chromosome images: AI on multimodal clinical/laboratory data for MDS screening,agreed
+W4310107981,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4310108513,exclude,title,not human chromosome images: composite comorbidity score and CAR-T outcomes in DLBCL,agreed
+W4310108954,exclude,title,not human chromosome images: CIBERSORTx transcriptomic signature for pediatric AML outcome,agreed
+W4310113862,exclude,title,not human chromosome images: Blood meeting abstract on EZH2 inhibition mechanisms in MDS,agreed
+W4310114356,exclude,title,not human chromosome images: genomic features and early-death risk in myeloma,agreed
+W4310117551,exclude,title,not human chromosome images: age-stratified impact of NPM1 mutation in AML,agreed
+W4310125546,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4310127412,exclude,title,not human chromosome images: unsupervised ML stratification of CLL patients on clinical/biological variables,agreed
+W4310159082,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4310159699,exclude,title,not human chromosome images: clinical risk score for acute GvHD after allogeneic transplant (CIBMTR),agreed
+W4310161289,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4310161896,exclude,title,conference abstract without clinical evaluation results: Blood 2022 meeting abstract on KMT2C mutations in infant leukemia,agreed
+W4310416478,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4310437435,exclude,title,not human chromosome images: rotifer meiosis,agreed
+W4311153976,exclude,title,not human chromosome images: synaptonemal complex in meiosis,agreed
+W4311473337,exclude,title,not human chromosome images: Leishmania ATR kinase thesis,agreed
+W4311589407,exclude,title,not human chromosome images: sex chromosome evolution review,agreed
+W4312211610,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4312522391,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4312545833,exclude,title,review or non-research item: eLife decision letter,agreed
+W4312627316,exclude,title,review or non-research item: eLife decision letter,agreed
+W4312992588,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4313066233,exclude,title,not human chromosome images: butterfly mimicry chapter,agreed
+W4313299842,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4313300226,exclude,title,review or non-research item: eLife decision letter,agreed
+W4313300451,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4317725549,exclude,title,not human chromosome images: synthetic RNA segregation system,agreed
+W4319321541,exclude,title,not human chromosome images: yeast meiosis,agreed
+W4319943417,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4319943451,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4319943888,exclude,title,review or non-research item: eLife decision letter,agreed
+W4320060758,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4320076890,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4320076969,exclude,title,review or non-research item: eLife decision letter,agreed
+W4322626788,exclude,title,not human chromosome images: prenatal genetic testing of ultrasound findings,agreed
+W4323363382,exclude,title,not human chromosome images: bacterial nucleoid protein,agreed
+W4323670767,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4323789053,exclude,title,review or non-research item: eLife decision letter,agreed
+W4323789110,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4324117212,include,full text,included as xu2023gimo,agreed
+W4327898511,exclude,title,non-human karyotype: Artemia meiosis/parthenogenesis cytology,agreed
+W4360599970,exclude,title,non-human karyotype: watermelon haploid induction,agreed
+W4361226158,exclude,title,review or non-research item: review of fertilization failure after ICSI,agreed
+W4362611327,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4362648130,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4362648144,exclude,title,review or non-research item: eLife decision letter,agreed
+W4362677346,exclude,title,not human chromosome images: mouse Niemann-Pick model,agreed
+W4363674563,exclude,title,not human chromosome images: wheat physiology,agreed
+W4365457199,exclude,title,not human chromosome images: IPSS-M application in MDS arising from aplastic anaemia/PNH,agreed
+W4366725046,exclude,title,not human chromosome images: soybean genome editing,agreed
+W4367048169,exclude,title,not human chromosome images: hepatocellular carcinoma biology,agreed
+W4376274565,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4376470039,exclude,title,review or non-research item: case-based literature review on SMAD4,agreed
+W4376483606,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4376611331,exclude,title,review or non-research item: eLife decision letter,agreed
+W4376611413,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4376875378,exclude,title,not human chromosome images: cell-free RNA/DNA liquid biopsy,agreed
+W4377008391,exclude,title,review or non-research item: eLife decision letter,agreed
+W4377008415,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4377008421,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4377023638,exclude,title,not human chromosome images: yeast meiosis,agreed
+W4377982266,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4378175290,exclude,abstract,review or non-research item: narrative review of genomic (NGS) stratification of hematological malignancies (HemaSphere 2023,agreed
+W4379798082,exclude,title,not human chromosome images: mango QTL mapping,agreed
+W4380988777,exclude,title,review or non-research item: eLife decision letter,agreed
+W4380989276,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4380990568,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4381276339,exclude,title,review or non-research item: eLife decision letter,agreed
+W4381517623,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4382645618,exclude,title,not human chromosome images: clinical case report,agreed
+W4383314744,exclude,title,review or non-research item: review of DDX3X variants,agreed
+W4384282400,exclude,title,review or non-research item: narrative review on EP1 receptor,agreed
+W4384819707,exclude,title,not human chromosome images: fungal enzyme evolution (genomics,agreed
+W4385078717,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4385207491,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4385330828,exclude,title,not human chromosome images: obstetric clinical study,agreed
+W4385597049,exclude,title,not human chromosome images: mosquito/viral sequencing,agreed
+W4385655614,exclude,abstract,not human chromosome images: random forest on EHR data predicting myeloma regimen choice,agreed
+W4385667289,exclude,abstract,"not human chromosome images: AIPSS-MDS random-forest prognostic model using cytogenetic risk group, not chromosome images",agreed
+W4385702748,exclude,abstract,not human chromosome images: synthetic AML patient cohort generated from clinical trial tabular data,agreed
+W4385727321,exclude,title,not human chromosome images: population genomics method,agreed
+W4385770404,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4385772066,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4385772072,exclude,title,review or non-research item: eLife decision letter,agreed
+W4385802517,exclude,title,not human chromosome images: C,agreed
+W4385875524,exclude,title,not human chromosome images: watermelon genetic mapping,agreed
+W4385892318,exclude,title,review or non-research item: editorial,agreed
+W4385932037,exclude,abstract,"not human chromosome images: Siamese network on Hi-C/Micro-C chromatin contact maps (chromatin conformation), not karyotype or metaphase images",agreed
+W4385949316,exclude,title,not human chromosome images: mouse meiosis genetics,agreed
+W4386018518,exclude,abstract,not human chromosome images: random forest on targeted sequencing data to predict AML induction response,agreed
+W4386043566,exclude,abstract,not human chromosome images: nnU-Net radiomics on FDG PET/CT to predict high-risk myeloma biology,agreed
+W4386052303,exclude,abstract,not human chromosome images: nnU-Net radiomics on FDG PET/CT for myeloma risk stratification,agreed
+W4386221594,exclude,title,review or non-research item: perspective on single-cell biomedicine,agreed
+W4386489397,exclude,title,review or non-research item: eLife decision letter,agreed
+W4386509490,exclude,abstract,not human chromosome images: clinical exome sequencing yield in anomalous pulmonary venous return,agreed
+W4386529360,exclude,title,review or non-research item: editorial,agreed
+W4386636420,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4386652651,exclude,title,review or non-research item: eLife decision letter,agreed
+W4386691643,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4386691845,exclude,title,review or non-research item: eLife decision letter,agreed
+W4386738334,exclude,title,not human chromosome images: fungal meiosis,agreed
+W4386946123,exclude,title,not human chromosome images: silkworm genes,agreed
+W4386993684,exclude,title,not human chromosome images: gene fusion in glioma (molecular pathology,agreed
+W4387169178,exclude,abstract,"not human chromosome images: Leukemia letter validating a high-hyperdiploidy ALL risk profile from written karyotype records (Cox regression in R), no image analysis ...",agreed
+W4387271859,exclude,title,not human chromosome images: fetal aberrant right subclavian artery cohort,agreed
+W4387354799,exclude,title,review or non-research item: educational note on ABO alleles,agreed
+W4387383525,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4387574400,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4387583311,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4387585503,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4387585511,exclude,title,review or non-research item: eLife decision letter,agreed
+W4387729128,exclude,title,not human chromosome images: oncology case review,agreed
+W4388586298,exclude,title,not human chromosome images: plant epigenetics,agreed
+W4389220329,exclude,title,not human chromosome images: generative AI for cohort definitions from trial protocols in myeloma,agreed
+W4389221656,exclude,title,not human chromosome images: ex vivo mathematical myeloma advisor (EMMA) platform,agreed
+W4389221692,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4389221848,exclude,title,not human chromosome images: graph neural networks on longitudinal EHR data for AML risk,agreed
+W4389222181,exclude,title,not human chromosome images: therapeutic decision engine on clinical/omics data in myeloma,agreed
+W4389222319,exclude,title,not human chromosome images: optimal conditioning intensity for AML transplant (clinical outcome analysis),agreed
+W4389229084,exclude,title,not human chromosome images: ML on real-world longitudinal claims data for myeloma treatment duration,agreed
+W4389229222,exclude,title,not human chromosome images: laboratory/biological study without chromosome image analysis or deep learning,agreed
+W4389229830,exclude,title,not human chromosome images: ML on blast morphology in bone marrow smears to predict AML molecular alterations,agreed
+W4389230528,exclude,title,not human chromosome images: prognostic model for relapsed AML from clinical/genetic variables,agreed
+W4389230962,exclude,title,not human chromosome images: AI on 2-D/3-D bone-marrow microenvironment images to infer myeloma cytogenetic subtypes,agreed
+W4389231014,exclude,title,not human chromosome images: drug-response profiling in relapsed/refractory ALL,agreed
+W4389231406,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4389231978,exclude,title,not human chromosome images: genomic characterization of daratumumab quadruplet response in myeloma,agreed
+W4389234513,exclude,title,not human chromosome images: gradient-boosting ensemble model for myeloma progression on clinical variables,agreed
+W4389234736,exclude,title,not human chromosome images: epigenetic profiling and ML for pediatric ALL risk stratification,agreed
+W4389234878,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4389235132,exclude,title,not human chromosome images: gene-expression ML classifiers for pediatric AML subtypes,agreed
+W4389235159,exclude,title,not human chromosome images: deep neural network time-to-event model on clinical/genomic data in pediatric B-ALL,agreed
+W4389242923,exclude,title,not human chromosome images: unsupervised ML stratification of CLL patients (later version),agreed
+W4389243025,exclude,title,not human chromosome images: generative AI synthetic histopathology images,agreed
+W4389243128,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4389243329,exclude,abstract,not human chromosome images: ML on clinical/laboratory data to distinguish inherited vs acquired bone-marrow failure (597 patients),agreed
+W4389243375,exclude,title,not human chromosome images: laboratory/biological study without chromosome image analysis or deep learning,agreed
+W4389243962,exclude,title,not human chromosome images: inter-facility evaluation of deep hematopoietic cell classifiers for marrow cytology,agreed
+W4389246641,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4389247413,exclude,title,not human chromosome images: AI cytomorphological classification of bone-marrow smears (979 cases),agreed
+W4389248458,exclude,title,not human chromosome images: single-cell transcriptomics and ML in pediatric MLL-subtype AML,agreed
+W4389259077,exclude,title,not human chromosome images: ML on bone marrow aspirate whole-slide smears to predict myeloma genetic subtypes,agreed
+W4389259155,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4389689715,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4389692961,exclude,title,review or non-research item: eLife decision letter,agreed
+W4389692965,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4390029697,exclude,title,review or non-research item: reply letter on reproductive hypotheses,agreed
+W4390061434,exclude,title,non-human karyotype: plant meiosis in Rosa canina,agreed
+W4390232443,exclude,title,not human chromosome images: tumour sequencing,agreed
+W4390500302,exclude,title,not human chromosome images: bacterial antibiotic resistance,agreed
+W4390516195,exclude,title,review or non-research item: keyword index,agreed
+W4390620703,exclude,abstract,"not human chromosome images: compilation of endocrinology meeting e-poster case abstracts, Indian J Endocrinol Metab 2023",agreed
+W4390655360,exclude,full text,review or non-research item: compilation of ESHG 2023 oral-presentation abstracts (Eur J Hum Genet 32 suppl,agreed
+W4390729330,exclude,title,review or non-research item: eLife decision letter,agreed
+W4390730784,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4390777909,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4391289305,exclude,title,not human chromosome images: CNV detection from exome sequencing vs array CGH (DDD study,agreed
+W4391337916,exclude,title,review or non-research item: review of QF-PCR prenatal diagnosis (other version of the Preprints.org review,agreed
+W4391349102,exclude,title,not human chromosome images: bacterial plasmid,agreed
+W4391383877,exclude,title,review or non-research item: eLife author response (peer-review document) on an unrelated biology topic,agreed
+W4391383882,exclude,title,review or non-research item: eLife editor's evaluation,agreed
+W4391383930,exclude,title,review or non-research item: eLife decision letter,agreed
+W4391486149,exclude,title,not human chromosome images: neuroimaging deep learning,agreed
+W4391594833,exclude,title,non-human karyotype: cyprinid fish chromosomes,agreed
+W4391678363,exclude,title,not human chromosome images: cell biology (Rab11a/C9orf72,agreed
+W4391994463,exclude,title,not human chromosome images: ML on targeted RNA sequencing for sarcoma diagnosis,agreed
+W4392185177,exclude,title,not human chromosome images: poplar genome assembly,agreed
+W4392196694,exclude,title,review or non-research item: editorial,agreed
+W4392453811,exclude,title,"non-human karyotype: fish, butterflyfishes",agreed
+W4392606691,exclude,full text,version of included study burnside2026gimo: earlier two-case pilot abstract of the journal article,agreed
+W4392845386,exclude,abstract,no deep learning: genotoxicity test scoring mitotic chromosomal aberrations after marigold leaf extract exposure,agreed
+W4392928679,exclude,title,not human chromosome images: evolution of meiotic recombination genes,agreed
+W4392935478,exclude,title,not human chromosome images: DNA methylation sequencing,agreed
+W4393076476,exclude,title,not human chromosome images: DNA methylation neural-network classifier for pancreatic cancer (conference abstract),agreed
+W4393856358,exclude,title,review or non-research item: editorial,agreed
+W4394082947,exclude,title,not human chromosome images: supplementary data files of a kinetoplastid kinetochore study,agreed
+W4394196953,exclude,title,not human chromosome images: Kinetoplastida supplementary data table,agreed
+W4394257322,exclude,title,non-human karyotype: frog karyotype,agreed
+W4394285035,exclude,title,not human chromosome images: supplementary data files of a kinetoplastid kinetochore study,agreed
+W4394302118,exclude,title,not human chromosome images: supplementary data files of a kinetoplastid kinetochore study,agreed
+W4394310101,exclude,title,not human chromosome images: Kinetoplastida supplementary data table,agreed
+W4394314330,exclude,title,not human chromosome images: supplementary data files of a kinetoplastid kinetochore study,agreed
+W4394349028,exclude,title,non-human karyotype: Figshare dataset copy of fish karyotype article W3097343951,agreed
+W4394363735,exclude,title,not human chromosome images: supplementary data files of a kinetoplastid kinetochore study,agreed
+W4394383916,exclude,title,not human chromosome images: Kinetoplastida supplementary data table,agreed
+W4394442809,exclude,title,not human chromosome images: supplementary data files of a kinetoplastid kinetochore study,agreed
+W4394694438,exclude,title,not human chromosome images: NIPT versus chorionic villus sampling,agreed
+W4394797727,exclude,title,not human chromosome images: network intrusion detection,agreed
+W4394969761,exclude,full text,conference abstract without clinical evaluation results: conference poster with no numeric results,adjudicated
+W4396689982,exclude,title,not human chromosome images: plant homologous pairing commentary,agreed
+W4397034018,exclude,title,not human chromosome images: chromatin remodelling condensates,agreed
+W4398761963,exclude,title,not human chromosome images: bacterial nucleoid,agreed
+W4399666321,exclude,abstract,not human chromosome images: single-sperm whole-genome amplification and next-generation sequencing aneuploidy study,agreed
+W4399851071,exclude,title,not human chromosome images: orchid genome,agreed
+W4400188710,exclude,title,not human chromosome images: fungal meiosis,agreed
+W4400344217,exclude,title,not human chromosome images: murine bone biology,agreed
+W4400370641,exclude,abstract,"not human chromosome images: RNN applied to ultra low-pass genome sequencing data for absence-of-heterozygosity detection, not chromosome images",agreed
+W4400872267,exclude,title,not human chromosome images: bacterial genomics,agreed
+W4401010911,exclude,title,not human chromosome images: mouse non-Mendelian transmission (oocyte,agreed
+W4401231185,exclude,title,not human chromosome images: marine genomics,agreed
+W4401463224,exclude,title,review or non-research item: review of sex-chromosome protein homologs,agreed
+W4401500465,exclude,title,non-human karyotype: plant Robertsonian translocations,agreed
+W4401633488,exclude,title,not human chromosome images: mycobacterial condensin,agreed
+W4401732008,exclude,title,review or non-research item: editorial,agreed
+W4401759885,exclude,title,not human chromosome images: nematode genome assembly,agreed
+W4402006238,exclude,title,not human chromosome images: deep association of copy number variants from genomic data,agreed
+W4402266183,exclude,title,not human chromosome images: embryo spindle length quantification,agreed
+W4402578371,exclude,title,not human chromosome images: fish spermatogenesis,agreed
+W4402638152,exclude,title,not human chromosome images: groundnut gene family,agreed
+W4402665755,exclude,title,not human chromosome images: bacterial antimicrobial susceptibility,agreed
+W4403150999,exclude,title,not human chromosome images: mouse endocrinology meeting abstract,agreed
+W4403765848,exclude,title,not human chromosome images: immunology of TP53 polymorphism,agreed
+W4403867336,exclude,title,not human chromosome images: plant virology,agreed
+W4403904325,exclude,title,not human chromosome images: weed genome and population genetics,agreed
+W4404429065,exclude,title,not human chromosome images: bacterial chromosome segregation,agreed
+W4404513389,exclude,title,not human chromosome images: meiotic crossover genetics,agreed
+W4404642989,exclude,title,not human chromosome images: evolutionary theory of eukaryotes,agreed
+W4405038367,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4405038636,exclude,title,"conference abstract without clinical evaluation results: Blood 2024 meeting abstract on HMGA2 aberrations in CALR-mutated myelofibrosis, no AI-assisted karyotyping",agreed
+W4405038968,exclude,title,not human chromosome images: spatial atlas of gastrointestinal acute GvHD,agreed
+W4405039341,exclude,title,not human chromosome images: ML risk scores for myeloma from Harmony big-data platform clinical/genomic variables,agreed
+W4405039562,exclude,title,not human chromosome images: risk score for newly diagnosed myeloma from clinical/laboratory variables,agreed
+W4405040503,exclude,title,not human chromosome images: laboratory/biological study without chromosome image analysis or deep learning,agreed
+W4405041402,exclude,title,"not human chromosome images: ML pipeline on RNA-seq profiles for BCP-ALL subtype classification (IntegrateALL, ASH version)",agreed
+W4405041473,exclude,title,not human chromosome images: deep learning on longitudinal blood measurements (OMOP CDM) for AML survival,agreed
+W4405041831,exclude,title,not human chromosome images: AI on bone marrow aspirate morphology to predict myeloma genetic alterations,agreed
+W4405041851,exclude,title,not human chromosome images: laboratory/biological study without chromosome image analysis or deep learning,agreed
+W4405041955,exclude,title,not human chromosome images: plasma metabolome in AML,agreed
+W4405042166,exclude,title,not human chromosome images: game-theory-informed ML on molecular alterations in AML,agreed
+W4405042180,exclude,title,not human chromosome images: AI digital-twin platform on multimodal real-world clinical data in hematology,agreed
+W4405042350,exclude,title,not human chromosome images: laboratory/biological study without chromosome image analysis or deep learning,agreed
+W4405043217,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4405043465,exclude,abstract,"not human chromosome images: AI (MOSAIC) clustering of 20,054 myeloid neoplasms on clinical, morphological, cytogenetic-result and mutation features",agreed
+W4405043825,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4405043949,exclude,title,not human chromosome images: clonal haematopoiesis in whole-genome-sequenced UK Biobank participants,agreed
+W4405044183,exclude,title,not human chromosome images: molecular-based ecosystem for CMML personalized medicine,agreed
+W4405044485,exclude,title,not human chromosome images: clinical/molecular comparison of MDS/AML and secondary AML,agreed
+W4405044584,exclude,title,not human chromosome images: drug sensitivity by cell of origin/fusion in KMT2A-rearranged BCP-ALL,agreed
+W4405045081,exclude,title,not human chromosome images: genomic structural variants in normal-karyotype AML,agreed
+W4405045086,exclude,title,not human chromosome images: digital twins as control groups for Ph-negative ALL trials,agreed
+W4405045239,exclude,title,not human chromosome images: multimodal explainable deep data fusion (MAGAERA) for MDS prognosis on clinical/genomic variables,agreed
+W4405045557,exclude,title,not human chromosome images: AI on spatial immune-cell relationships in myeloma bone marrow tissue,agreed
+W4405045675,exclude,title,not human chromosome images: image-level nucleomorphologic features vs molecular subtypes of MPN,agreed
+W4405046021,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4405046347,exclude,title,not human chromosome images: deep learning predicting JAK2/CALR/TET2/ASXL1 from whole-slide marrow images,agreed
+W4405046359,exclude,title,not human chromosome images: AI morphological subtyping of myeloma single cells to predict FISH abnormalities,agreed
+W4405047239,exclude,title,not human chromosome images: AI-generated synthetic multimodal longitudinal data in hematology,agreed
+W4405047272,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4405047276,exclude,title,not human chromosome images: large language models for clinical information retrieval,agreed
+W4405047422,exclude,title,not human chromosome images: radiomics on imaging for myeloma risk,agreed
+W4405047487,exclude,abstract,version of included study: shamsi2022karyoai: ASH 2024 meeting abstract (Blood 144 Suppl 1:1544,agreed
+W4405047489,exclude,title,not human chromosome images: AI digital pathology for myeloid neoplasms,agreed
+W4405047502,exclude,title,not human chromosome images: subclone-aware prognosis from genomic data in myeloma,agreed
+W4405051121,exclude,title,not human chromosome images: transfer learning on plasma-cell morphology to predict early death in myeloma,agreed
+W4405052063,exclude,title,not human chromosome images: reduced-feature IPSS-M risk model for MDS,agreed
+W4405053216,exclude,title,not human chromosome images: HOX/MEIS gene-expression profiling in AML,agreed
+W4405053573,exclude,title,not human chromosome images: AI-generated synthetic patient data for daratumumab benefit in myeloma,agreed
+W4405054023,exclude,title,not human chromosome images: AI detection of MDS from neutrophil morphology in peripheral blood,agreed
+W4405095993,exclude,title,not human chromosome images: deep learning of cis-regulatory code of fusion transcription factors,agreed
+W4405126111,exclude,title,not human chromosome images: retrospective clinical outcome cohort of higher-risk MDS treated with HMA +/- venetoclax,agreed
+W4405348657,exclude,title,not human chromosome images: cell-free DNA prenatal screening,agreed
+W4405654366,exclude,title,not human chromosome images: plant cultivation review,agreed
+W4405746666,exclude,abstract,review or non-research item: narrative conference talk on precision medicine in multiple myeloma,agreed
+W4405980300,exclude,title,not human chromosome images: colorectal cancer transcriptomics,agreed
+W4406030299,exclude,title,"not human chromosome images: mitotic cell biology, protein phase separation",agreed
+W4406110815,exclude,title,not human chromosome images: mammalian meiosis recombination,agreed
+W4406310677,exclude,title,not human chromosome images: oilseed rape genetics,agreed
+W4406319233,exclude,title,not human chromosome images: colorectal cancer transcriptomics,agreed
+W4406323333,exclude,title,not human chromosome images: Drosophila synaptonemal complex evolution,agreed
+W4407083698,exclude,title,not human chromosome images: chromosomal microarray yield,agreed
+W4407241423,exclude,title,not human chromosome images: crop genomics,agreed
+W4407247320,exclude,title,not human chromosome images: colorectal cancer transcriptomics,agreed
+W4407395702,exclude,title,not human chromosome images: Arabidopsis meiosis heat tolerance,agreed
+W4407405969,exclude,title,not human chromosome images: fungal genomics,agreed
+W4407757080,exclude,title,not human chromosome images: cotton transcriptomics,agreed
+W4407768647,exclude,title,not human chromosome images: molecular mechanism of Cornelia de Lange/CHOPS syndromes,agreed
+W4407802775,exclude,title,not human chromosome images: Y-chromosome population genetics,agreed
+W4408156909,exclude,title,not human chromosome images: 3D genome reconstruction from Pore-C sequencing data,agreed
+W4408158911,exclude,title,not human chromosome images: molecular PGT for microduplication,agreed
+W4408169424,exclude,full text,version of included study burnside2026gimo: earlier meeting abstract (bone-marrow arm) of the journal article,agreed
+W4408169487,include,full text,included as avenarius2025gimo,adjudicated
+W4408314403,exclude,title,review or non-research item: editorial,agreed
+W4408501817,exclude,full text,no quantitative evaluation: meeting abstract reports qualitative results only,adjudicated
+W4408502089,include,full text,included as steele2025gimo,agreed
+W4408560060,exclude,title,not human chromosome images: ML on telomere-related gene expression signatures in hepatocellular carcinoma,agreed
+W4408588189,exclude,title,not human chromosome images: Arabidopsis meiosis,agreed
+W4408636091,exclude,title,not human chromosome images: maize phosphorus pathway,agreed
+W4409051943,exclude,title,not human chromosome images: plant transcription factor,agreed
+W4409054264,exclude,title,not human chromosome images: microbiome metagenomics,agreed
+W4409082694,exclude,title,not human chromosome images: plant spindle kinase,agreed
+W4409283938,exclude,title,not human chromosome images: mouse meiotic XY crossover,agreed
+W4409449302,exclude,title,not human chromosome images: stroke pharmacology,agreed
+W4409466606,exclude,title,not human chromosome images: optical genome mapping,agreed
+W4409578539,exclude,title,not human chromosome images: kidney disease nanoparticle study,agreed
+W4409771613,exclude,title,review or non-research item: editorial,agreed
+W4409880138,exclude,title,not human chromosome images: fungal meiosis,agreed
+W4409984194,exclude,title,not human chromosome images: obstetric fetal reduction,agreed
+W4410266282,exclude,abstract,"not human chromosome images: bioRxiv study of Cas9-induced DNA break repair, mosaicism and aneuploidy in human embryos and cells assessed by sequencing",agreed
+W4410297105,exclude,title,not human chromosome images: fetal ultrasound nuchal translucency detection,agreed
+W4410331117,exclude,title,non-human karyotype: thesis on telomere bouquet chromosome movements in fission yeast meiosis,agreed
+W4410338512,exclude,title,not human chromosome images: laboratory/biological study without chromosome image analysis or deep learning,agreed
+W4410357844,exclude,title,not human chromosome images: centipedegrass gene family,agreed
+W4410411008,exclude,title,not human chromosome images: rice transcriptomics,agreed
+W4410826565,exclude,title,not human chromosome images: NIPT and ultrasound screening,agreed
+W4411198502,exclude,title,not human chromosome images: fish gene expression,agreed
+W4411235739,exclude,abstract,review or non-research item: practitioners' perspective/overview of automation and AI in cytogenetics laboratories (Mol Cytogenet 2025,agreed
+W4411664547,exclude,title,not human chromosome images: mouse neuroscience,agreed
+W4411664625,exclude,title,non-human karyotype: plant chromosome painting,agreed
+W4411709509,exclude,title,review or non-research item: textbook chapter on linkage and recombination,agreed
+W4412124475,exclude,title,review or non-research item: editorial on antimicrobial susceptibility,agreed
+W4412488944,exclude,title,not human chromosome images: C,agreed
+W4412782267,exclude,title,not human chromosome images: bacterial conjugation,agreed
+W4412812317,exclude,title,review or non-research item: systematic review of Cri du Chat genotype-phenotype correlations,agreed
+W4412841480,exclude,title,not human chromosome images: first-trimester placental ultrasound volume,agreed
+W4413039581,exclude,title,not human chromosome images: protist mitosis,agreed
+W4413058329,exclude,title,not human chromosome images: plant gene regulation,agreed
+W4413110963,exclude,title,not human chromosome images: exome sequencing in tetralogy of Fallot,agreed
+W4413153407,exclude,abstract,not human chromosome images: CRISPR-Sirius time-lapse imaging of chromatin loci in interphase nuclei with explainable ML/Shapley analysis,agreed
+W4413249283,exclude,title,review or non-research item: book chapter on prenatal diagnosis,agreed
+W4413278913,exclude,title,not human chromosome images: EZH2 inhibition and translocations in B cells,agreed
+W4413775323,exclude,title,review or non-research item: systematic review of AI prognostic models in AML,agreed
+W4413780620,exclude,title,"version of included study: R291: SOHO 2025 poster listing (CLML 25 Suppl, p",agreed
+W4413782909,exclude,title,not human chromosome images: microbiome and metabolomic biomarkers,agreed
+W4413810823,exclude,title,review or non-research item: conference supplement item ALL-990 (Clin Lymphoma Myeloma Leuk 2025;25 suppl.) whose title indicates a general overview of genetic testing ...,agreed
+W4414011184,exclude,title,not human chromosome images: zebrafish meiosis,agreed
+W4414018073,exclude,title,not human chromosome images: leukemia drug study,agreed
+W4414032773,exclude,title,not human chromosome images: plant gene regulation,agreed
+W4414069398,exclude,title,not human chromosome images: gecko sex-chromosome gene homologs,agreed
+W4414442763,exclude,abstract,"no deep learning: 10-year retrospective prenatal karyotype/CNV-seq diagnostic yield study, no image analysis or AI",agreed
+W4414576676,exclude,abstract,not human chromosome images: RNA-seq pipeline with ML virtual karyotyping (KaryALL) for B-ALL subtypes,agreed
+W4414675836,exclude,title,not human chromosome images: Arabidopsis meiosis spindle positioning,agreed
+W4414824014,exclude,title,not human chromosome images: congenital myopathy SRPK3/TTN variants,agreed
+W4414994716,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4415057471,exclude,abstract,"not human chromosome images: NIPT tabular data: chromosome 13/18/21 Z-scores, GC content, X concentration, BMI",agreed
+W4415102323,exclude,title,non-human karyotype: hemp genome assembly and sex-chromosome analysis,agreed
+W4415255639,exclude,abstract,"not human chromosome images: NIPT anomaly detection on 1,687 tabular samples",agreed
+W4415668927,exclude,full text,"no deep learning: deep learning not stated for the AI clustering platform, and the AI output was not evaluated",adjudicated
+W4415669573,exclude,title,review or non-research item: systematic review of TKI-resistant high-risk CML management,agreed
+W4416009262,exclude,title,not human chromosome images: quail sex-chromosome gene expression,agreed
+W4416020033,exclude,title,not human chromosome images: PTEN mRNA cancer immunotherapy,agreed
+W4416112201,exclude,title,not human chromosome images: fetal ultrasound marker,agreed
+W4416205135,exclude,title,not human chromosome images: molecular/clinical AML cohort,agreed
+W4416268050,exclude,title,not human chromosome images: plant de novo genes review,agreed
+W4416449734,exclude,title,not human chromosome images: immunology meeting abstract,agreed
+W4416552643,exclude,title,not human chromosome images: prenatal ultrasound case report,agreed
+W4416552818,exclude,title,not human chromosome images: gut urate metabolism,agreed
+W4416596358,exclude,title,not human chromosome images: mouse model of Williams syndrome,agreed
+W4416916354,exclude,title,not human chromosome images: optical genome mapping of a family,agreed
+W4416919593,exclude,title,not human chromosome images: orange gene family,agreed
+W4417002714,exclude,title,not human chromosome images: machine learning on genomic (SNP-array) data for acquired regions of homozygosity in B-ALL (conference abstract),agreed
+W4417006651,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4417007114,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4417007324,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W4417007330,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4417007369,exclude,title,not human chromosome images: comorbidity-integrated IPSS-M risk model for MDS,agreed
+W4417007713,exclude,title,conference abstract without clinical evaluation results: Blood 2025 meeting abstract re-analysing complex karyotype definitions in myeloid malignancies,agreed
+W4417007733,exclude,title,not human chromosome images: ML/comparative modelling of transplant impact in MDS,agreed
+W4417008630,exclude,title,not human chromosome images: vision-transformer classification of leukemic blast cells,agreed
+W4417009059,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4417009636,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4417009732,exclude,title,not human chromosome images: automated multiplexed immunofluorescence for lymphoma diagnosis,agreed
+W4417010343,exclude,title,not human chromosome images: integrated epigenetic and genetic (molecular) profiling for leukemia diagnosis,agreed
+W4417011272,exclude,title,not human chromosome images: clinical/epidemiological study without chromosome image analysis or deep learning,agreed
+W4417011677,exclude,title,not human chromosome images: genomic/single-cell/functional profiling of CD48-CD244 axis in myeloma NK cells,agreed
+W4417011727,exclude,title,not human chromosome images: prognostic model for transplant outcomes in myelofibrosis,agreed
+W4417012368,exclude,title,not human chromosome images: ResNet18 classification of ALL in peripheral blood smears,agreed
+W4417012730,exclude,abstract,not human chromosome images: evaluation of large language models as AML treatment decision support on chart data (20 patients),agreed
+W4417013006,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4417013108,exclude,title,not human chromosome images: AML protein biomarker meeting abstract,agreed
+W4417013109,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4417013233,exclude,title,review or non-research item: systematic review and meta-analysis of AI for MGUS-to-myeloma progression,agreed
+W4417013379,exclude,title,conference abstract without clinical evaluation results: Blood 2025 meeting abstract on trisomy 8 genomics and outcomes in AML,agreed
+W4417013394,exclude,title,not human chromosome images: AI prediction of response/relapse to venetoclax+HMA in AML from clinical/genomic data,agreed
+W4417013776,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4417013798,exclude,title,not human chromosome images: evaluation of large language models in hematologic clinical decision-making,agreed
+W4417013820,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W4417015761,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4417016718,exclude,title,not human chromosome images: LSTM neural Cox survival model on clinical parameters,agreed
+W4417017778,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4417017779,exclude,title,not human chromosome images: transformer on DNA methylation data for leukemia diagnosis,agreed
+W4417018470,exclude,title,not human chromosome images: ensemble ML proteomic signature for relapse in pediatric B-ALL,agreed
+W4417018858,exclude,title,not human chromosome images: deep learning subtype classification of acute leukemia from bone-marrow smears,agreed
+W4417018947,exclude,title,not human chromosome images: random survival forest prognostic model for NPM1-mutated AML,agreed
+W4417019183,exclude,title,not human chromosome images: genomic/molecular/omics study without chromosome image analysis,agreed
+W4417021286,exclude,title,"not human chromosome images: plasma-cell morphology in bone marrow, not chromosomes",agreed
+W4417021470,exclude,title,not human chromosome images: integrated ML/genomic profiling of blast-crisis CML,agreed
+W4417072894,exclude,title,not human chromosome images: thyroid tumour genetics,agreed
+W4417261409,exclude,title,not human chromosome images: meiotic Holliday junction resolution (yeast,agreed
+W4417483651,exclude,title,review or non-research item: editorial,agreed
+W4417521658,exclude,title,not human chromosome images: barley meiosis,agreed
+W7104023540,exclude,title,not human chromosome images: mouse model dataset,agreed
+W7104287817,exclude,title,not human chromosome images: quail gene expression supplementary material,agreed
+W7108451172,exclude,title,not human chromosome images: AI on bone marrow morphology to predict AML genetic alterations,agreed
+W7108456249,exclude,title,not human chromosome images: phase 1/2 clinical trial of blinatumomab plus pembrolizumab in R/R B-ALL,agreed
+W7108671238,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W7108736723,exclude,abstract,"not human chromosome images: ResNet34 classifier on peripheral-blood-smear images for ALL (RADIANT, Blood 2025 suppl.)",agreed
+W7108839697,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W7111187326,exclude,title,"not human chromosome images: dataset on atmospheric pollutants and genetic alterations in products of conception (genetic test results, no image analysis",agreed
+W7111442945,exclude,title,non-human karyotype: house cricket meiosis/mitosis,agreed
+W7112084579,exclude,title,not human chromosome images: yeast meiosis (dissertation,agreed
+W7114789281,exclude,abstract,review or non-research item: issue-level paratext record showing the graphical abstract of included study R165,agreed
+W7117316151,exclude,title,not human chromosome images: sugarcane gene editing,agreed
+W7118095870,exclude,title,not human chromosome images: mangrove genome assembly,agreed
+W7119475722,exclude,title,not human chromosome images: plant recombination prediction,agreed
+W7123526469,exclude,title,non-human karyotype: satellite DNA on plant (Narenga) chromosomes,agreed
+W7123770344,include,full text,included as ardila2025cancergenet,agreed
+W7124178531,exclude,abstract,not human chromosome images: NIPT sequencing-derived features for female-fetus aneuploidy detection with a heterogeneous machine-learning ensemble,agreed
+W7124682463,exclude,title,not human chromosome images: NKX2-5 mutation family study,agreed
+W7125135224,exclude,abstract,"no deep learning: retrospective clinical study of invasive prenatal diagnosis for isolated aberrant right subclavian artery, no image analysis",agreed
+W7125813569,exclude,abstract,"not human chromosome images: NIPT sequencing features (Z-scores, GC content) modelled with logistic/probit/robust regression, no images and no deep learning",agreed
+W7125947814,include,full text,included as tabassum2026xai,agreed
+W7125974033,exclude,title,not human chromosome images: C,agreed
+W7126268325,exclude,title,not human chromosome images: machine learning for sequencing structural-variant filtering,agreed
+W7126591528,exclude,title,non-human karyotype: immuno-FISH in maize (thesis,agreed
+W7127597656,exclude,title,not human chromosome images: bacterial genomics,agreed
+W7127944989,exclude,title,not human chromosome images: barley gene family,agreed
+W7128539711,exclude,title,not human chromosome images: mouse oocyte meiosis,agreed
+W7128711560,exclude,title,non-human karyotype: plant chromosome number,agreed
+W7129222867,exclude,abstract,not human chromosome images: YOLOv8-CoAtNet detection of fetal biomarkers such as nuchal translucency on 2D ultrasound for Down syndrome risk,agreed
+W7130562139,exclude,title,not human chromosome images: Chl1 DNA helicase biophysics (conference abstract),agreed
+W7130583920,exclude,title,not human chromosome images: biophysics meeting abstract on RNA-protein clusters,agreed
+W7130647142,exclude,title,not human chromosome images: sugarcane transcriptomics thesis,agreed
+W7131615865,exclude,title,not human chromosome images: zebrafish meiosis,agreed
+W7131679089,exclude,abstract,"not human chromosome images: NIPT timing and female-fetus abnormality detection from 1,377 clinical samples",agreed
+W7133322428,exclude,abstract,"not human chromosome images: NIPT timing and female-fetus anomaly detection from 1,286 clinical/sequencing records",agreed
+W7133604469,exclude,full text,"conference abstract without clinical evaluation results: single-patient case report, no evaluation of the AI system",adjudicated
+W7133743871,include,full text,included as steele2026gimo,agreed
+W7134834388,exclude,abstract,"no deep learning: Figshare data deposit of the Turner syndrome reproductive-outcome study (same title as W7134976928), clinical karyotype records only, no ...",agreed
+W7134976928,exclude,abstract,"no deep learning: retrospective clinical study of 145 Turner syndrome karyotypes and reproductive outcomes (Climacteric 2026), no image analysis",agreed
+W7135206166,exclude,title,review or non-research item: correction to a review,agreed
+W7137832183,exclude,title,not human chromosome images: bacterial protein,agreed
+W7138910008,exclude,abstract,"not human chromosome images: NIPT timing optimisation and trisomy detection from Z-scores/GC content/BMI in >1,600 cases",agreed
+W7139058153,exclude,title,not human chromosome images: plant nitrate signaling,agreed
+W7140086367,exclude,title,not human chromosome images: Y-STR population genetics,agreed
+W7140313133,exclude,title,not human chromosome images: fetal ultrasound nuchal translucency segmentation,agreed
+W7141777632,exclude,title,not human chromosome images: thesis on prenatal ultrasound screening of thoraco-abdominal anomalies,agreed
+W7143915382,exclude,title,not human chromosome images: bacterial genomics (dissertation,agreed
+W7148292251,exclude,abstract,not human chromosome images: fetal ultrasound abnormality detection with EfficientNet-B0/U-Net,agreed
+W7149095202,exclude,title,not human chromosome images: prenatal ultrasound,agreed
+W7150983217,exclude,title,not human chromosome images: C,agreed
+W7151795705,exclude,title,not human chromosome images: AlphaFold2 protein-structure analysis in plants,agreed
+W7154716247,exclude,title,not human chromosome images: bacterial quorum sensing,agreed
+W7154953367,exclude,abstract,"not human chromosome images: NIPT Z-scores, maternal traits and sequencing metrics for 137 female fetuses",agreed
+W7155016926,exclude,title,not human chromosome images: clinicopathologic/genomic tumour study,agreed
+W7159825625,exclude,title,not human chromosome images: insect odorant-binding proteins,agreed
+W7160064480,exclude,title,"review or non-research item: review of computational chromatin-loop detection (Hi-C), not chromosome images",agreed
+W7160258664,exclude,title,not human chromosome images: rotifer oocyte DNA repair,agreed
+W7160412389,exclude,title,not human chromosome images: NIPT sequencing data modelling,agreed
+W7160425301,exclude,title,not human chromosome images: NIPT timing and fetal anomaly modelling,agreed
+W7160551425,exclude,title,not human chromosome images: NIPT sampling-timing prediction from clinical data,agreed
+W7161238562,exclude,title,review or non-research item: editorial,agreed
+W7161420498,exclude,title,not human chromosome images: fission yeast genetic assay,agreed
+W7161553584,exclude,title,not human chromosome images: centromeric satellites in female meiosis,agreed
+W7161815111,exclude,title,non-human karyotype: meiotic MLH1 foci on synaptonemal complexes in killifish Nothobranchius virgatus,agreed
+W7162259841,exclude,title,not human chromosome images: frog genome assembly,agreed
+W7162397547,exclude,abstract,not human chromosome images: random forest and SHAP anomaly detection on NIPT sequencing Z-scores,agreed
+W7162431527,exclude,title,not human chromosome images: C,agreed
+W7162487342,exclude,abstract,conference abstract without clinical evaluation results: JCO 2026 meeting abstract on liquid-biopsy NGS of breast cancer CNS metastases,agreed
+W7162722129,exclude,title,not human chromosome images: kinesin inhibitor in nematode (dissertation,agreed
+W7162807594,exclude,title,not human chromosome images: meiotic recombination and nondisjunction thesis,agreed
+W7163044981,exclude,title,not human chromosome images: NIPT timing analysis,agreed
+W7163147060,exclude,abstract,review or non-research item: narrative review of conventional karyotyping in Down syndrome,agreed
+W7163761297,exclude,title,not human chromosome images: fungal transposable elements,agreed
+W7163809301,exclude,abstract,"not human chromosome images: PGT-A embryo biopsies analysed by low-pass whole-genome sequencing with SNP haplotyping, no chromosome images or deep learning",agreed
+W7163901914,exclude,title,not human chromosome images: NGS chimerism case report,agreed
+W7164359999,exclude,title,not human chromosome images: Arabidopsis meiotic crossover regulation,agreed
+W7164391418,exclude,title,not human chromosome images: chlamydial histone biology,agreed
+W7165477864,exclude,title,review or non-research item: SOHO state-of-the-art review on higher-risk MDS,agreed
+W7165745383,exclude,title,not human chromosome images: K-means/PSO for NIPT timing,agreed
+W7165942710,exclude,title,not human chromosome images: recombination hotspot genomics,agreed
+W7167486261,exclude,title,review or non-research item: mathematics/physics essay,agreed
+W7167783441,exclude,title,review or non-research item: editorial,agreed
+W7169205991,exclude,title,not human chromosome images: bacterial phylogenomics,agreed
+W7169682480,exclude,title,not human chromosome images: Marek's disease virus protein study,agreed
+W7169783630,exclude,title,not human chromosome images: machine learning on NIPT sequencing data,agreed
+W7169840452,exclude,title,not human chromosome images: theoretical genome evolution,agreed
+W7169933411,exclude,title,not human chromosome images: fine-tuning a genome-sequence model on personal genomes (dissertation,agreed
+W7170054309,exclude,title,not human chromosome images: plant pangenomics,agreed
+W7170754783,exclude,title,review or non-research item: SOHO state-of-the-art review on ruxolitinib predictive markers,agreed
+W7171730183,exclude,title,not human chromosome images: sorghum gene family,agreed
+W7171780632,exclude,title,not human chromosome images: NIPT sequencing data modelling,agreed
+W7171958360,exclude,title,not human chromosome images: NIPT sequencing data modelling,agreed
+W7172332236,exclude,title,not human chromosome images: C,agreed
+W7172397033,exclude,title,not human chromosome images: mouse Pten/oxytocin epigenetics,agreed
+W7172508237,include,full text,included as kanimozhi2026,agreed
+W7172552582,exclude,title,not human chromosome images: chickpea genetics,agreed
+W7198493846,exclude,title,not human chromosome images: bacterial symbiosis (dissertation,agreed
+W7202292605,exclude,title,not human chromosome images: NIPT sequencing data modelling,agreed
+W7202300230,exclude,full text,"no deep learning: proposed LSQC-ENL classifier is a single-hidden-layer extreme learning machine: 500 random hidden neurons, output weights by Moore-Penrose ...",agreed
+W7203452672,exclude,abstract,not human chromosome images: non-invasive prenatal detection from sequencing data with a logistic regression + XGBoost soft-voting ensemble,agreed
+W7203678787,exclude,abstract,review or non-research item: book chapter on ethics/public health of prenatal diagnostic technologies,agreed
+W7203740154,include,full text,included as shivakumar2026ijcisim,agreed
+W7203768241,exclude,title,not human chromosome images: machine learning on NIPT data for timing and fetal anomaly detection,agreed
+W7203966838,exclude,title,not human chromosome images: pulmonary fibrosis signalling,agreed
+W7204157619,exclude,abstract,"not human chromosome images: DNA-methylation epitypes and ML for AML risk estimation (1,262 patients)",agreed
+W7204243295,exclude,title,"published after the review window: Crossref: first published online 2026-11-27, no earlier preprint relation)",agreed
+W7204629005,exclude,title,not human chromosome images: bacterial antimicrobial resistance,agreed
+W7204701685,exclude,title,"not human chromosome images: machine-learning model on clinical, genomic or other non-image data (karyotype results at most as tabular input",agreed
+W7204719967,exclude,title,not human chromosome images: evaluation of large language models with guideline prompts in AML,agreed
+W7204733838,exclude,title,not human chromosome images: clinical analysis of durable remission after HMA in higher-risk MDS,agreed
+W7212082407,exclude,title,not human chromosome images: melon gene family,agreed
+W7213259438,exclude,title,non-human karyotype: primate karyotype evolution,agreed
+W7213289530,exclude,title,not human chromosome images: Hi-C chromatin conformation in Down syndrome,agreed
+W7213676840,exclude,title,not human chromosome images: Drosophila/mammalian DNA repair thesis,agreed
+W7213943889,exclude,title,not human chromosome images: ML predicting myeloma cytogenetic abnormalities from gene-expression data,agreed
+W7214011572,exclude,title,not human chromosome images: TKI resistance mutagenesis screens in Ph-like ALL (conference abstract),agreed
+W7214208306,exclude,title,not human chromosome images: rice CDC20 mitosis/meiosis study (plant,agreed
+W7215693213,exclude,title,not human chromosome images: house fly sex chromosome genomics,agreed
+W7216656078,exclude,title,not human chromosome images: genome-wide association study of leprosy,agreed
+W7219179593,exclude,abstract,"not human chromosome images: multicentre cohort comparing NIPT, amniocentesis, CVS, CMA and WES for fetal anomaly management",agreed
+W7220352878,exclude,abstract,"other cytogenetic assay: DEB-induced chromosome breakage analysis for Fanconi anemia diagnosis in Thai patients, manual metaphase scoring, no deep learning",agreed
+W7221675806,exclude,abstract,"not human chromosome images: long-read sequencing, RNA-seq and ML model of autosomal silencing in X-autosome translocations",agreed
+W7222783992,exclude,abstract,"no deep learning: clinical diagnostic-yield study of conventional karyotyping, CNV-seq and WES in prenatal congenital heart disease",agreed
+W7223013743,include,full text,included as burnside2026gimo,agreed
+W7223158369,exclude,abstract,"not human chromosome images: ML combined with an SIR model on qPCR, clinical and laboratory data to predict deep molecular response in CML",agreed
+W7223222755,exclude,title,non-human karyotype: dragonfly karyotype evolution,agreed
+W7223302207,exclude,title,not human chromosome images: bacterial plasmid protein,agreed
+W7223449447,exclude,abstract,"not human chromosome images: NIPT timing and female-fetus anomaly detection with multivariate regression, grouping optimisation and multi-feature fusion classification ...",agreed
+W7225858432,exclude,title,review or non-research item: review of premeiotic endoreplication in hybrid teleost fish and aquaculture,agreed
+W7235239361,exclude,title,not human chromosome images: plant genome architecture,agreed
+W7236820811,exclude,title,not human chromosome images: fungal genomics,agreed
+W7237182108,exclude,title,not human chromosome images: mango gene family,agreed
+W7238828117,exclude,abstract,published after the review window: Crossref published-online 2026-11-18,agreed
+W7239443564,exclude,title,published after the review window: bioRxiv posted 2026-11-24),agreed
+W7240547388,exclude,title,not human chromosome images: rat cardiac exercise study,agreed
