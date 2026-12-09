@@ -1,7 +1,7 @@
 # PRISMA 2020 checklist
 
 Where each item of the PRISMA 2020 statement (Page et al., BMJ 2021) is reported in the review (version 4,
-8 December 2026). Section, table and figure numbers refer to the manuscript; "Repository" refers to this repository.
+9 December 2026). Section, table and figure numbers refer to the manuscript; "Repository" refers to this repository.
 
 | Section and item | # | Location |
 |---|---|---|
